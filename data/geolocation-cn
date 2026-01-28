@@ -26,6 +26,9 @@ include:getui
 include:jiguang
 include:umeng
 
+# 神策数据
+sensorsdata.cn
+
 # category-httpdns-cn is mainly for advertising purpose
 include:category-httpdns-cn
 
@@ -35,9 +38,9 @@ include:category-httpdns-cn
 # Bank & Finance & Insurance & Securities
 include:category-bank-cn
 include:category-securities-cn
-include:eastmoney
+include:eastmoney @-!cn
 include:everbright
-include:pingan
+include:pingan @-!cn
 include:taikang
 
 ## 航财通·校园付
@@ -52,26 +55,18 @@ lufaxcdn.com
 pospal.cn
 
 # CDN or SDWAN
+include:category-cdn-cn
+
 include:aws-cn
-include:baishancloud
-include:bootcdn
-include:cloudflare-cn
 include:ctyun
-include:dwion
 include:maocloud
 include:qingcloud
-include:qiniu
 include:snodehome
 include:ucloud
-include:upai
-include:wangsu
 include:yunfanjiasu
 
 ## 百家云
 baijiayun.com
-## 创世云
-chuangcache.com
-chuangcdn.com
 ## 123 云盘 CDN
 cjjd19.com
 ## 明源云
@@ -80,15 +75,11 @@ mingyuanyun.com
 mypaas.com
 mypaas.com.cn
 myypark.com
-## FUNCDN
-funcdn.com
-## 北京知道创宇信息技术股份有限公司
-jiashule.com
-jiasule.com
-yunaq.com
 ## 即刻雾联（北京）
 ## https://github.com/v2fly/domain-list-community/pull/1352#issuecomment-1345476790
 jikeiot.cloud
+## JSDMirror前端公共资源站
+jsdmirror.com
 ## 开普云
 kaipuyun.cn
 kaipuyun.com
@@ -101,11 +92,11 @@ pkoplink.com
 
 # E-commerce
 include:58tongcheng
-include:ctrip
+include:ctrip @-!cn
 include:dangdang
-include:dewu
+include:dewu @-!cn
 include:dongjiao
-include:jd
+include:jd @-!cn
 include:lianjia
 include:meituan
 include:miaomiaozhe
@@ -120,6 +111,8 @@ include:ziroom
 
 ## 无忧易售
 51selling.com
+## 爱回收
+aihuishou.com
 ## 唯品会
 appsimg.com
 appvipshop.com
@@ -188,6 +181,7 @@ znds.com # 智能电视网
 
 423down.com # 423Down
 acwifi.net # 路由器技术分享
+appinn.com # 小众软件
 chongdiantou.com # 充电头网
 ghxi.com # 果核剥壳
 iplaysoft.com # 异次元软件世界
@@ -198,6 +192,8 @@ winos.me # WINOS 精简社区
 
 # Healthcare
 include:category-hospital-cn
+## 安徽药品人才网
+ahfda.com
 ## 丁香园
 biomart.cn
 dxy.com
@@ -237,8 +233,14 @@ xiamenair.com # 厦门航空
 12306.cn
 95306.cn
 ccrgt.com
+## 北京市政交通一卡通
+bmac.com.cn
+## 车来了
+chelaile.net.cn
 ## 跨境巴士
 kuajing84.com
+## 掌上公交
+mygolbs.com
 ## 宁停车
 ningtingche.com
 ## 航旅纵横
@@ -322,25 +324,46 @@ include:zhubajie
 ## 容联七陌 客服 营销
 7moor-fs1.com
 7moor.com
+## Alook 浏览器
+alookweb.com
 ## 安兔兔
 antutu.com
+antutu.net
 ## 拓竹科技
 bambulab.com
 bblmw.com
 ## BOSS 直聘
 bosszhipin.com
 zhipin.com
+## 下厨房
+chuimg.com
+xiachufang.com
+## 天润融通 AI外呼 客服
+clink.cn
 ## 当贝
 dangbei.com
 dangbei.net
+## DCloud 数字天堂
+dcloud.io
+dcloud.net.cn
 ## 酷控
 deepepg.com
 kookong.com
 ## 滴答清单
 dida365.com
+## 兑吧
+dui88.com
+duiba.com.cn
 ## 快应用
 hapjs.org
 quickapp.cn
+## 乐播投屏
+hpplay.cn
+lbtp.com
+lebo.cn
+lebo.com.cn
+lebo.top
+mirrorcast.cn
 ## 货拉拉
 huolala.cn
 ## 火绒
@@ -350,6 +373,8 @@ i8tq.com
 tq121.com.cn
 weather.com.cn
 weatherdt.com
+## 沉浸式翻译 (中国版)
+immersivetranslate.cn
 ## 掌阅
 ireader.com
 zhangyue.com
@@ -376,6 +401,8 @@ soboten.com
 tacool.com
 ## Via 浏览器
 viayoo.com
+## X 浏览器
+xbext.com
 ## 印象笔记
 yinxiang.com
 ## 智联招聘
@@ -384,18 +411,19 @@ zhaopin.cn
 # Tech companies & Orginations
 include:aisiku # 北京艾斯酷科技有限公司
 include:akiko # 秋子酱科技
-include:alibaba
+include:alibaba @-!cn
 include:baidu
 include:beisen
 include:bluepoch
-include:bytedance
-include:didi
+include:bytedance @-!cn
+include:didi @-!cn
 include:dingdatech # 叮哒出行(杭州金通互联科技有限公司)
 include:dji
 include:gree
 include:haier
+include:hikvision
 include:honor
-include:huawei
+include:huawei @-!cn
 include:hupun # 杭州湖畔网络技术有限公司
 include:iflytek
 include:ishumei # 北京数美时代科技有限公司
@@ -407,14 +435,14 @@ include:meizu
 include:midea
 include:narwal # 云鲸科技
 include:netease
-include:oppo
+include:oppo @-!cn
 include:qihoo360
 include:sumkoo #北京尚古创新科技有限公司
 include:tcl
-include:tencent
+include:tencent @-!cn
 include:tongfang
-include:vivo
-include:xiaomi
+include:vivo @-!cn
+include:xiaomi @-!cn
 include:xunlei
 include:youquan # 祐全科技
 include:yuanbei # 上海圆贝信息科技有限公司
@@ -422,13 +450,22 @@ include:zte
 
 51togic.com # 泰捷WEBOX
 avlyun.com # 安天移动安全
+dreame.tech # 追觅科技
 hisensehitachi.com # 海信日立官网
+insta360.com # 影石Insta360
 jamcz.com # 晨钟网络科技
+jmgo.com # 坚果投影
+mediastory.cc # 闪电分镜
 roborock.com # 石头科技
 socpk.com # 极客湾移动芯片排行
 suzuki-china.com # 铃木中国官网
 udesk.cn # 沃丰科技
+ysjf.com # 影视飓风
 
+# 飞牛
+fnnas.com
+fnnas.net
+fnos.net
 # 稿定（厦门）信息服务有限公司
 ## 花瓣网 闽ICP备2021013850号
 huaban.com
@@ -442,13 +479,20 @@ xsbapp.cn
 
 # Telecommunication
 include:chinabroadnet
-include:chinamobile
-include:chinatelecom
+include:chinamobile @-!cn
+include:chinatelecom @-!cn
 include:chinatower
-include:chinaunicom
+include:chinaunicom @-!cn
 
 # 在线工具
-include:ipip # IPIP ip地理位置数据库
+## IPIP ip地理位置数据库
+include:ipip @-!cn
+
+## 白描
+baimiao.tech
+baimiaoapp.com
+shinescan.tech
+uzero.cn
 
 chaziyu.com # 滇ICP备2024035496号
 fofa.info # Fofa网站测绘（华顺信安）
@@ -631,7 +675,6 @@ aiops.com
 aipai.com
 airchangan.com
 airguilin.com
-aisee.tv # 粤ICP备10217959号-12
 aiskycn.com
 aizhan.com
 aldwx.com # 京ICP备17030349号-1
@@ -646,7 +689,6 @@ apk3.com
 apk8.com
 aplaybox.com
 appchina.com
-appinn.com
 arpun.com
 asklib.com
 babytree.com
@@ -927,7 +969,6 @@ houdao.com
 houyuantuan.com
 hteacher.net
 huashengdaili.com
-huatu.com
 huize.com
 hujia.org
 huochepiao.com
@@ -978,7 +1019,6 @@ jiazhao.com
 jiemeng8.com
 jikexueyuan.com
 jinianbi.com
-jinrongren.net
 jinse.com
 jinti.com
 jisuxia.com
@@ -1121,7 +1161,6 @@ nxog.top # 湘ICP备2022006601号-1
 nzbdw.com
 oadz.com
 oeeee.com
-offcn.com
 officese.com
 oicq88.com
 okooo.com
@@ -1134,7 +1173,6 @@ onlinedown.net
 onlinesjtu.com
 onlylady.com
 opdown.com
-ottcn.com # 津ICP备12004891号-2
 oupeng.com
 p2peye.com
 p5w.net
@@ -1166,7 +1204,6 @@ qiaobutang.com
 qie.tv
 qifeiye.com
 qijiayoudao.net
-qingdaochina.org
 qingsongchou.com
 qiumibao.com
 qizuang.com
@@ -1357,7 +1394,6 @@ xdqtech.com # 上邻 | 新渡桥科技 浙ICP备2020031247号-1
 xdtool.com # 闽ICP备2024056202号-4
 xdwan.com
 xfdown.com
-xiachufang.com
 xiaobaixitong.com
 xiaoe-tech.com
 xiaogouh5.com

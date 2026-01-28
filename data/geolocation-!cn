@@ -3,15 +3,13 @@
 # AI Chat
 include:category-ai-!cn
 
-# Anime, Comics & Games
-include:category-acg
-
 # Advertisment & Analytics
 include:pubmatic
 include:taboola
 
 # Anti-censorship & Anti-GFW & Privacy protection & VPN tools
 include:category-anticensorship
+include:category-proxy-tunnels
 
 # Art & Design & Photography
 include:artstation
@@ -49,17 +47,10 @@ include:stripe
 include:visa
 
 # CDN companies & Services
-include:akamai
+include:category-cdn-!cn
+
 include:awempire
-include:cdn77
-include:cloudflare
-include:fastly
-include:imgix
-include:limelight
-include:pagecdn
-include:quantil
 include:scaleflex
-include:stackpath
 include:wistia
 
 # Certificate authorities
@@ -111,6 +102,8 @@ include:w3schools
 include:zotero
 
 chemequations.com # 线上化学方程式！
+geogebra.org
+wolframalpha.com
 
 # Entertainment & Games & Music & Podcasts & Videos
 include:category-entertainment
@@ -163,6 +156,7 @@ include:category-enhance-gaming
 include:category-mobile-repair
 include:category-ntp
 include:category-password-management
+include:category-web-archive
 include:decryptipastore # iOS
 
 include:rsshub
@@ -207,7 +201,6 @@ include:jwplayer
 include:kindle4rss
 include:kodi
 include:liberapay
-include:linguee
 include:localizejs
 include:madshi
 include:mapbox
@@ -246,7 +239,6 @@ include:trello
 include:tumblr
 include:tutanota
 include:vercel
-include:webflow
 include:wix
 include:wordpress
 include:zendesk
@@ -254,22 +246,31 @@ include:zeplin
 include:zoho
 include:zoom
 
-biliplus.com # BiliPlus
-
-# Graphing for Science and Engineering
-originlab.com
-
-# Online LaTeX Editor
-cloudlatex.io
-overleaf.com
-
-# Aurora Open Source Software (https://gitlab.com/AuroraOSS)
+## Aurora Open Source Software (https://gitlab.com/AuroraOSS)
 auroraoss.com
-
-# CookiePro, provides cookies and tracking
+## BiliPlus
+biliplus.com
+## CataBoom
+cataboom.com
+## Consent Management Platforms / Cookie service
+consentpro.com
 cookiepro.com
 cookielaw.org
 onetrust.com
+osano.com
+usercentrics.eu
+## Greasy Fork
+greasyfork.org
+## Online LaTeX Editor
+cloudlatex.io
+overleaf.com
+## Translator & Dictionary
+include:linguee
+collinsdictionary.com
+ldoceonline.com
+immersivetranslate.com # 沉浸式翻译 (国际版)
+## OriginLab (Graphing for Science and Engineering)
+originlab.com
 
 # Software development
 include:category-dev
@@ -284,9 +285,8 @@ include:demonoid
 include:nyaa
 include:piratebay
 include:rarbg
-
-# User scripts
-greasyfork.org
+dmhy.org
+rutor.info
 
 # VPN services
 include:category-vpnservices
@@ -302,6 +302,7 @@ include:wikimedia
 
 atwiki.jp
 touhouwiki.net
+wiki.gg
 
 # Others
 include:avaxhome
@@ -321,6 +322,3 @@ include:tsquare
 include:windy
 include:xdty
 include:xingrz
-
-# 沉浸式翻译
-immersivetranslate.com
