@@ -10,6 +10,8 @@ include:shanbay
 include:xueersi
 include:yuanfudao
 
+edu.cn
+
 # 雨课堂
 include:yuketang
 ## 雨豆课堂
@@ -19,11 +21,11 @@ yushiyan.net
 ## 学堂在线
 xuetangx.com
 
-edu.cn
-
 # 国家智慧教育公共服务平台
 cbern.com.cn
 smartedu.cn
+# 国家教育资源公共服务平台
+eduyun.cn
 
 # 教育部学生服务与素质发展中心
 # 京ICP备19004913号
@@ -59,6 +61,8 @@ zbbm.net
 neea.cn
 # neea.edu.cn
 
+# 二一教育
+21cnjy.com
 # 云校
 91yunxiao.com
 # 爱云校/好分数
@@ -71,17 +75,33 @@ baicizhan.com
 baicizhan.org
 bczcdn.com
 bczeducation.cn
+# 班小二
+banxiaoer.com
+banxiaoer.net
+# 爱思博特国际教育
+beie.org
+# 毕业之家科研服务平台
+biyehome.net
 # Burning Vocabulary
 burningvocabulary.cn
 burningvocabulary.com
 # 世纪外语网
 centuryenglish.com
+# 中教双元/教育在线
+cepsp.cn
+eol.cn
 # 中国地质大学 继续教育学院
 cugbonline.cn
+# 大连财经学院 大财校园
+dcshfu.com
 # 第二教育网
 dearedu.com
 # 莞教通
 dgjy.net
+# 海词词典
+dict.cn
+# 对分易
+duifene.com
 # 在职研究生教育信息网
 eduei.com
 # 中公
@@ -89,9 +109,16 @@ eoffcn.com
 jinrongren.net
 offcn.com
 zggqzp.com
+zgjsks.com
 zgsydw.com
+# 高绩网
+gaojidata.com
 # 高考100
 gk100.com
+# 智德通达
+guojibk.com
+# 广州应用科技学院
+gzasc.com
 # 华图
 huatu.com
 sydw8.com
@@ -103,6 +130,11 @@ xir.cn
 # 日语测试
 j-test.com
 nattest-china.com
+# 菁优网
+jyeoo.com
+jyeoo.net
+# 中山市纪雅学校智慧消费平台
+jzagile.com
 # 课播云校
 keboyunxiao.com
 # 课堂派
@@ -116,6 +148,11 @@ llscdn.com
 llsserver.com
 # 马哥教育
 magedu.com
+# 墨墨背单词
+maimemo.com
+maimemostatus.com
+# 墨墨记忆卡
+markji.com
 # CIS NanoMasters
 neoscholar.com
 neoschool.com
@@ -123,14 +160,32 @@ neoschool.com
 oldboyedu.com
 # 批改网
 pigai.org
+# 蜻蜓志愿
+qingtingai.net
+# 曲一线教育
+quyixian.com
+# 荣德基教育
+rongdeji.cn
+rudder.com.cn
 # 公考知识库
 saduck.top
+# 天星教育
+tesoon.com
+# 外研在线
+unipus.cn
 # 未来云校
 weilaiyunxiao.com
 # 北京嘉瑞新创教育咨询有限公司
 winyoungreading.com
+# 博茂择优
+wjwai.com
+zysn.net
 # 时代行云
 x-cloud.cc
+# 西瓜创客
+xiguacity.cn
+# 西柚英语
+xiyouyingyu.com
 # 学科网
 xkw.com
 zxxk.com
@@ -138,7 +193,16 @@ zxxk.com
 yunzhuxue.com
 # “叶圣陶杯”全国中学生新作文大赛
 ystbds.com
+# 中国高校在线
+zggx100.com
 # 小站教育
 zhan.com
 # 智慧树
 zhihuishu.com
+# 浙江省教育考试院
+zjzs.net
+# 作文素材类
+zuowen8.com
+zuowenjun.com
+zuowenku.net
+zuowenwang.net

@@ -1,5 +1,10 @@
-include:qihoo360-ads
 include:starworld
+
+# TLDs
+anquan
+shouji
+xihuan
+yun
 
 360.cn
 360.com
@@ -64,6 +69,7 @@ so.com
 sou.cn
 sou.com
 urlqh.cn
+wukongsafe.cn
 xiaoluyouxuan.com
 xiaoluzhidian.com
 xjietiao.com
@@ -74,3 +80,15 @@ yunpan.cn
 beifangsl.cn
 zhaomi.cn
 zhaomishijie.com
+
+# Ads/tracking
+c.sayhi.360.cn @ads
+fenxi.360.cn @ads
+fenxi.com @ads
+lianmeng.360.cn @ads
+mediav.com @ads
+mvad.com @ads
+qhupdate.com @ads
+s.360.cn @ads
+s.so.360.cn @ads
+s.union.360.cn @ads

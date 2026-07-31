@@ -1,9 +1,24 @@
 kino.pub
+kino.watch
 kinopub.online
+kpdl.link
 
 # Mirror sites
+ahc.ovh # sub domains mirror
 gfw.ovh # sub domains mirror
+tsx.ovh # sub domains mirror
 mos-gorsud.co # kinopub domain to generate a mirror site through gfw.ovh
 
+# kinopub API services
+api.alador.space
+m.alador.space
+support-kp.com
+
 # kinopub CDN servers
+cdn-service.space
+cdn2cdn.com
+cdn2site.com
+pushbr.com # poster images CDN
+smarttvcdn.online
+
 regexp:(\w+)-static-[0-9]+\.cdntogo\.net$

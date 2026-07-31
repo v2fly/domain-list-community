@@ -19,73 +19,63 @@ var (
 	exportLists = flag.String("exportlists", "", "Lists to be exported, separated by ',' (empty for _all_)")
 )
 
-type DomainRule struct {
-	Type  string
-	Value string
-	Attrs []string
+type GeoSites struct {
+	Sites   []*router.GeoSite
+	SiteIdx map[string]int
 }
 
-type DomainList struct {
-	Name  string
-	Rules []DomainRule
-}
-
-func (d *DomainRule) domain2String() string {
-	dstring := d.Type + ":" + d.Value
-	if len(d.Attrs) != 0 {
-		dstring += ":@" + strings.Join(d.Attrs, ",@")
-	}
-	return dstring
-}
-
-func loadGeosite(path string) ([]DomainList, map[string]*DomainList, error) {
+func loadGeosite(path string) (*GeoSites, error) {
 	data, err := os.ReadFile(path)
 	if err != nil {
-		return nil, nil, fmt.Errorf("failed to read geosite file: %w", err)
+		return nil, fmt.Errorf("failed to read geosite file: %w", err)
 	}
 	vgeositeList := new(router.GeoSiteList)
 	if err := proto.Unmarshal(data, vgeositeList); err != nil {
-		return nil, nil, fmt.Errorf("failed to unmarshal: %w", err)
+		return nil, fmt.Errorf("failed to unmarshal: %w", err)
 	}
-	domainLists := make([]DomainList, len(vgeositeList.Entry))
-	domainListByName := make(map[string]*DomainList, len(vgeositeList.Entry))
-	for i, vsite := range vgeositeList.Entry {
-		rules := make([]DomainRule, 0, len(vsite.Domain))
-		for _, vdomain := range vsite.Domain {
-			rule := DomainRule{Value: vdomain.Value}
-			switch vdomain.Type {
-			case router.Domain_RootDomain:
-				rule.Type = dlc.RuleTypeDomain
-			case router.Domain_Regex:
-				rule.Type = dlc.RuleTypeRegexp
-			case router.Domain_Plain:
-				rule.Type = dlc.RuleTypeKeyword
-			case router.Domain_Full:
-				rule.Type = dlc.RuleTypeFullDomain
-			default:
-				return nil, nil, fmt.Errorf("invalid rule type: %+v", vdomain.Type)
-			}
-			for _, vattr := range vdomain.Attribute {
-				rule.Attrs = append(rule.Attrs, vattr.Key)
-			}
-			rules = append(rules, rule)
-		}
-		domainLists[i] = DomainList{
-			Name:  strings.ToUpper(vsite.CountryCode),
-			Rules: rules,
-		}
-		domainListByName[domainLists[i].Name] = &domainLists[i]
+	gs := &GeoSites{Sites: vgeositeList.Entry}
+	gs.SiteIdx = make(map[string]int, len(gs.Sites))
+	for i, site := range gs.Sites {
+		gs.SiteIdx[strings.ToUpper(site.CountryCode)] = i
 	}
-	return domainLists, domainListByName, nil
+	return gs, nil
 }
 
-func exportSite(name string, domainListByName map[string]*DomainList) error {
-	domainList, ok := domainListByName[strings.ToUpper(name)]
-	if !ok {
-		return fmt.Errorf("list '%s' does not exist", name)
+func domain2Builder(d *router.Domain, b *strings.Builder) error {
+	switch d.Type {
+	case router.Domain_RootDomain:
+		b.WriteString(dlc.RuleTypeDomain)
+	case router.Domain_Full:
+		b.WriteString(dlc.RuleTypeFullDomain)
+	case router.Domain_Plain:
+		b.WriteString(dlc.RuleTypeKeyword)
+	case router.Domain_Regex:
+		b.WriteString(dlc.RuleTypeRegexp)
+	default:
+		return fmt.Errorf("invalid rule type: %+v", d.Type)
 	}
-	if len(domainList.Rules) == 0 {
-		return fmt.Errorf("list '%s' is empty", name)
+	b.WriteByte(':')
+	b.WriteString(d.Value)
+	for i, attr := range d.Attribute {
+		if i == 0 {
+			b.WriteByte(':')
+		} else {
+			b.WriteByte(',')
+		}
+		b.WriteByte('@')
+		b.WriteString(attr.Key)
+	}
+	return nil
+}
+
+func exportSite(name string, gs *GeoSites) error {
+	idx, ok := gs.SiteIdx[strings.ToUpper(name)]
+	if !ok {
+		return fmt.Errorf("list %q does not exist", name)
+	}
+	vDomains := gs.Sites[idx].Domain
+	if len(vDomains) == 0 {
+		return fmt.Errorf("list %q is empty", name)
 	}
 	file, err := os.Create(filepath.Join(*outputDir, name+".yml"))
 	if err != nil {
@@ -94,13 +84,19 @@ func exportSite(name string, domainListByName map[string]*DomainList) error {
 	defer file.Close()
 	w := bufio.NewWriter(file)
 	fmt.Fprintf(w, "%s:\n", name)
-	for _, domain := range domainList.Rules {
-		fmt.Fprintf(w, "  - %q\n", domain.domain2String())
+	var b strings.Builder
+	b.Grow(64)
+	for _, vdomain := range vDomains {
+		b.Reset()
+		if err := domain2Builder(vdomain, &b); err != nil {
+			return err
+		}
+		fmt.Fprintf(w, "  - %q\n", b.String())
 	}
 	return w.Flush()
 }
 
-func exportAll(filename string, domainLists []DomainList) error {
+func exportAll(filename string, gs *GeoSites) error {
 	file, err := os.Create(filepath.Join(*outputDir, filename))
 	if err != nil {
 		return err
@@ -108,33 +104,33 @@ func exportAll(filename string, domainLists []DomainList) error {
 	defer file.Close()
 	w := bufio.NewWriter(file)
 	w.WriteString("lists:\n")
-	for _, domainList := range domainLists {
-		fmt.Fprintf(w, "  - name: %s\n", strings.ToLower(domainList.Name))
-		fmt.Fprintf(w, "    length: %d\n", len(domainList.Rules))
+	var b strings.Builder
+	b.Grow(64)
+	for _, site := range gs.Sites {
+		fmt.Fprintf(w, "  - name: %q\n", strings.ToLower(site.CountryCode))
+		fmt.Fprintf(w, "    length: %d\n", len(site.Domain))
 		w.WriteString("    rules:\n")
-		for _, domain := range domainList.Rules {
-			fmt.Fprintf(w, "      - %q\n", domain.domain2String())
+		for _, vdomain := range site.Domain {
+			b.Reset()
+			if err := domain2Builder(vdomain, &b); err != nil {
+				return err
+			}
+			fmt.Fprintf(w, "      - %q\n", b.String())
 		}
 	}
 	return w.Flush()
 }
 
-func main() {
-	flag.Parse()
-
-	// Create output directory if not exist
-	if _, err := os.Stat(*outputDir); os.IsNotExist(err) {
-		if mkErr := os.MkdirAll(*outputDir, 0755); mkErr != nil {
-			fmt.Println("Failed to create output directory:", mkErr)
-			os.Exit(1)
-		}
+func run() error {
+	// Make sure output directory exists
+	if err := os.MkdirAll(*outputDir, 0755); err != nil {
+		return fmt.Errorf("failed to create output directory: %w", err)
 	}
 
-	fmt.Printf("Loading %s...\n", *inputData)
-	domainLists, domainListByName, err := loadGeosite(*inputData)
+	fmt.Printf("loading source data %q...\n", *inputData)
+	geoSites, err := loadGeosite(*inputData)
 	if err != nil {
-		fmt.Println("Failed to loadGeosite:", err)
-		os.Exit(1)
+		return fmt.Errorf("failed to loadGeosite: %w", err)
 	}
 
 	var exportListSlice []string
@@ -149,16 +145,25 @@ func main() {
 
 	for _, eplistname := range exportListSlice {
 		if strings.EqualFold(eplistname, "_all_") {
-			if err := exportAll(filepath.Base(*inputData)+"_plain.yml", domainLists); err != nil {
-				fmt.Println("Failed to exportAll:", err)
+			if err := exportAll(filepath.Base(*inputData)+"_plain.yml", geoSites); err != nil {
+				fmt.Printf("[Error] failed to exportAll: %v\n", err)
 				continue
 			}
 		} else {
-			if err := exportSite(eplistname, domainListByName); err != nil {
-				fmt.Println("Failed to exportSite:", err)
+			if err := exportSite(eplistname, geoSites); err != nil {
+				fmt.Printf("[Error] failed to exportSite: %v\n", err)
 				continue
 			}
 		}
-		fmt.Printf("list: '%s' has been exported successfully.\n", eplistname)
+		fmt.Printf("list: %q has been exported successfully\n", eplistname)
+	}
+	return nil
+}
+
+func main() {
+	flag.Parse()
+	if err := run(); err != nil {
+		fmt.Printf("[Fatal] critical error: %v\n", err)
+		os.Exit(1)
 	}
 }

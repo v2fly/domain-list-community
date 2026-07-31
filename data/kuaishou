@@ -1,11 +1,10 @@
-include:kuaishou-ads
-
 ecukwai.com
 gifshow.com
 inkuai.com
 inkwai.com
 ksapisrv.com
 kskwai.com
+kspkg.com
 kuaishou.cn
 kuaishou.com
 kuaishouapps.com
@@ -14,5 +13,16 @@ kuaishouzt.com
 kwaicdn.com
 kwaizt.com
 kwimgs.com
+qingque.cn
+viviv.com
 wsukwai.com
 yximgs.com
+
+# Ads/tracking
+adbkwai.com @ads
+adkwai.com @ads
+adukwai.com @ads
+e.kuaishou.cn @ads
+e.kuaishou.com @ads
+full:log-sdk.gifshow.com @ads
+full:wlog.kuaishou.com @ads
