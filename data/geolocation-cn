@@ -961,6 +961,7 @@ include:netease @-!cn
 include:oppo @-!cn
 include:qianxin
 include:qihoo360
+include:skyworth
 include:sumkoo #北京尚古创新科技有限公司
 include:tcl
 include:tencent @-!cn
@@ -1068,9 +1069,6 @@ threatbook.com
 qiantucdn.com
 ## 享道出行
 saicmobility.com
-## 创维
-skyworth.com
-skyworthdigital.com
 ## T3出行
 t3go.cn
 ## 小拉出行
