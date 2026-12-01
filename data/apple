@@ -730,10 +730,15 @@ xn--kput3imi374g.xn--hxt814e # 苹果手机.网店
 xn--ohq11k7pl25iyo8a.cn @cn # 苹果专卖店.cn
 xn--ruq8a011kt6y.xn--hxt814e # 苹果保修.网店
 
-full:apple.com.akadns.net
-full:configuration-lb.ls-apple.com.akadns.net
-full:push-apple.com.akadns.net
+# Apple-exclusive CDN domains
+apple-support.akadns.net
+apple.com.akadns.net
+apple.com.edgekey.net
+cdn-apple.com.akadns.net
 courier-push-apple.com.akadns.net
+ls-apple.com.akadns.net
+origin-apple.com.akadns.net
+push-apple.com.akadns.net
 
 # Domains and services below are available in China mainland
 # Use in config file like this: "geosite:apple@cn"
