@@ -1,5 +1,6 @@
 cctv.cn
 cctv.com
+cctv.com.cn
 cctv4g.com
 cctvlib.cn
 cctvlib.com.cn
@@ -12,6 +13,7 @@ chinaepg.cn
 chinalive.com
 chinaott.com
 citv.net.cn
+cmgadx.com
 cnms.net.cn
 cntv.cn
 cntv.com.cn
@@ -31,16 +33,19 @@ olympicchannelchina.cn
 ottcn.com
 tvcc.cn
 tvcc.com.cn
-xn--fiq53l6wcx3kp9bc7joo6apn8a.cn # 中国广播电视总台.cn
-xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s # 中国广播电视总台.中国
-xn--fiq53l90et9fpncc7joo6apn8a.cn # 中央广播电视总台.cn
-xn--kprv4ewxfr9cpxcc7joo6apn8a.cn # 国家广播电视总台.cn
-xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s # 国家广播电视总台.中国
 yangshipin.cn
+yspapp.cn
 zggbdszt.cn
 zggbdszt.com.cn
 zggbdszt.net.cn
 zygbdszt.net.cn
+
+# Punycode domains
+xn--fiq53l6wcx3kp9bc7joo6apn8a.cn          # 中国广播电视总台.cn
+xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s  # 中国广播电视总台.中国
+xn--fiq53l90et9fpncc7joo6apn8a.cn          # 中央广播电视总台.cn
+xn--kprv4ewxfr9cpxcc7joo6apn8a.cn          # 国家广播电视总台.cn
+xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s  # 国家广播电视总台.中国
 
 # Ads/tracking
 ad.cctv.com @ads

@@ -67,9 +67,14 @@ iachina.cn
 baicaf.com
 ## 航财通·校园付
 cc-pay.cn
+## 畅捷支付
+chanpay.com
 ## 橙券
 51106.cn
 chengquan.cn
+## 汇付天下
+cloudpnr.com
+huifu.com
 ## 国联安基金
 cpicfunds.com
 ## 易鑫金融
@@ -97,6 +102,8 @@ lehuipay.com
 ## 连连
 lianlian.com
 lianlianpay.com
+## 招联消费金融
+mucfc.com
 ## 银豹收银系统
 pospal.cn
 ## 趣店
@@ -110,6 +117,9 @@ shfft.com
 ## 收钱吧
 shouqianba.com
 wosaimg.com
+## 联动优势
+umfintech.com
+umpay.com
 ## 易宝支付
 yeepay.com
 ## 银盛支付
@@ -245,6 +255,12 @@ homeinns.com
 ## 欣欣旅游网
 cncn.com
 cncnimg.cn
+## 得力集团
+deli-tools.com
+delicloud.com
+jslink.com
+nbdeli.cn
+nbdeli.com
 ## 嘀嗒出行
 didachuxing.com
 didapinche.com
@@ -317,8 +333,6 @@ manmanbuy.com
 ## 美物清单
 maxonesoft.com
 meiwulist.com
-## 得力集团
-nbdeli.com
 ## OZONBIGSELL分析产品系统
 ozonbigsell.com
 ## 朴朴
@@ -380,6 +394,7 @@ kdslife.com # 宽带山
 klpbbs.com # 苦力怕论坛
 mala.cn # 麻辣社区
 mcbbs.net # MCBBS论坛
+mydigit.cn # 数码之家
 netbig.top # 网大论坛
 pcbeta.com # 远景论坛
 right.com.cn # 恩山论坛
@@ -417,6 +432,8 @@ include:category-hospital-cn
 ## 快速问医生
 120ask.com
 120askimages.com
+## 兔灵-药品价格315网
+315jiage.cn
 ## 39健康网
 39.net
 ## 安徽药品人才网
@@ -439,6 +456,8 @@ chunyuyisheng.com
 ## 壹心理
 countsheep.cn
 xinli001.com
+## 中国医药信息查询平台
+dayi.org.cn
 ## 宁波全网云医疗
 eword.cn
 ## 好大夫在线
@@ -529,6 +548,8 @@ piyao.org.cn
 redcross.org.cn
 ## 宿迁市宿豫区启明金融调解中心
 sqqmtj.com
+## 中国文明网
+wenming.cn
 ## 中国殡葬网
 zgbznet.com.cn
 ## 中国记协网
@@ -552,6 +573,7 @@ springairlines.com
 ## 华夏航空
 chinaexpressair.com
 ## 中国南方航空
+csair.cn
 csair.com
 ## 中国联合航空
 flycua.com
@@ -717,6 +739,8 @@ include:zhubajie
 ## 容联七陌 客服 营销
 7moor-fs1.com
 7moor.com
+## 九五云客服
+95ykf.com
 ## 重庆安运科技股份有限公司
 aaej.cn
 ## 在意空气
@@ -830,8 +854,14 @@ isigning.com
 jianzhimao.com
 ## 职友集
 jobui.com
+## 逸创云客服
+kf5.com
 ## 鹿用
 luyong.com
+## 美洽客服
+meiqia.com
+meiqiacloud.com
+meiqiausercontent.com
 ## 美食天下
 meishichina.com
 meishitx.com
@@ -845,6 +875,8 @@ ntalker.com
 paidui.com
 ## 深信服
 sangfor.com.cn
+## 世强硬创平台
+sekorm.com
 ## 心知天气
 sencdn.com
 seniverse.com
@@ -866,6 +898,8 @@ tuhu.cn
 tuhu.org
 ## Via 浏览器
 viayoo.com
+## 卫瓴科技
+weiling.cn
 ## 微盟
 weimob.com
 weimobdc.com
@@ -873,6 +907,10 @@ weimobdc.com
 wenjuan.com
 ## X 浏览器
 xbext.com
+## 小鹅通
+xeknow.com
+xiaoe-tech.com
+xiaoeknow.com
 ## 印象笔记
 yinxiang.com
 ## 用友网络科技
@@ -961,6 +999,7 @@ include:netease @-!cn
 include:oppo @-!cn
 include:qianxin
 include:qihoo360
+include:skyworth
 include:sumkoo #北京尚古创新科技有限公司
 include:tcl
 include:tencent @-!cn
@@ -976,7 +1015,6 @@ include:zte
 
 51togic.com # 泰捷WEBOX
 avlyun.com # 安天移动安全
-bangcle.com # 梆梆安全
 dreame.tech # 追觅科技
 fastcom.com.cn # 迅捷
 ibaotu.com # 包图网
@@ -1006,6 +1044,9 @@ anquan.org
 hackernews.cc
 knownsec.com
 yunaq.com
+## 梆梆安全
+bangcle.com
+everisker.com
 ## 曹操出行
 caocao.com.cn
 caocaokeji.cn
@@ -1021,6 +1062,10 @@ seewo.com
 ## 上海互盾信息科技/迅捷PDF
 daotudashi.com
 xunjiepdf.com
+## 小天才/步步高
+eebbk.com
+eebbk.net
+okii.com
 ## 飞牛
 fnnas.com
 fnnas.net
@@ -1063,14 +1108,16 @@ onedns.net
 shellpub.com
 threatbook.cn
 threatbook.com
+## 奔图打印
+pantum.cn
 ## 千图网
 58pic.com
 qiantucdn.com
+## 老板电器
+robam.com
+shoprobam.com
 ## 享道出行
 saicmobility.com
-## 创维
-skyworth.com
-skyworthdigital.com
 ## T3出行
 t3go.cn
 ## 小拉出行
@@ -1175,7 +1222,6 @@ ycrx360.com
 114piaowu.com
 114shouji.com
 119you.com
-123u.com
 1637.com
 16888.com
 16rd.com
@@ -1543,7 +1589,6 @@ gaishitongshu.com # 粤ICP备19054075号-1
 game234.com
 gamepp.com # 蜀ICP备2023004459号-4
 gaojiua.com # 京ICP备2022012130号-1
-gaoshouyou.com
 gaoxiaojob.com
 gdjdxy.com
 gdliontech.com
@@ -1697,9 +1742,6 @@ jsyks.com
 juefeng.com
 julebu.co # 京ICP备2024090955号-1
 julive.com
-juwan.com
-juxia.com
-jyimg.com
 k366.com
 kaifubiao.com
 kaijiacloud.com # 闽ICP备15018608号-20
@@ -1712,7 +1754,6 @@ kaopu001.com
 kcttpa.com # 皖ICP备2026006852号-3
 kejet.net
 keyoo.com # 粤ICP备11037858号-3
-kf5.com
 kimiss.com
 kingdee.com
 kiwiot.com # 粤ICP备14028808号-1
@@ -1796,7 +1837,6 @@ meijian.com # 浙ICP备16010401号-5
 meika360.com
 meilishuo.com
 meimingteng.com
-meiqia.com
 metax-tech.com # 沪ICP备2020031767号-1
 meloong.com # 蜀ICP备2024111431号
 mengtuoshi.wang
@@ -1828,7 +1868,6 @@ mumayi.com
 muomou.com
 muzhiwan.com
 mydown.com
-mykuaidi.com # 赣ICP备2021007278号-3
 myshopex.com # 湘ICP备12010245号-1
 myshow360.net
 myyx618.com
@@ -2114,7 +2153,6 @@ xfdown.com
 xiankabao.com # 鲁ICP备2021037636号-1
 xiaobaixitong.com
 xiaochuanyun.com # 湘ICP备2023039366号-1
-xiaoe-tech.com
 xiaogouh5.com
 xiaoka.tv
 xiaokaxiu.com
