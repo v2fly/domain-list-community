@@ -12,6 +12,7 @@ include:huggingface
 include:jetbrains-ai
 include:liveperson
 include:manus
+include:meta-ai
 include:openai
 include:perplexity
 include:poe
@@ -47,12 +48,6 @@ typesafe.ai
 # Kimi/Moonshot
 kimi.ai
 moonshot.ai
-
-# Meta
-meta.ai
-metaaivm.com
-metaaiusercontent.com
-muse.ai
 
 agentclientprotocol.com
 anythingllm.com
