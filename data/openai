@@ -8,6 +8,8 @@ oaistatsig.com
 oaiusercontent.com
 openai.com
 openai.org
+openaimerge.com
+searchgpt.com
 sora.com
 
 # CDN & API
@@ -20,8 +22,10 @@ full:openaicomproductionae4b.blob.core.windows.net
 full:production-openaicom-storage.azureedge.net
 regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 
-# tracking
+# Tracking
 full:browser-intake-datadoghq.com @ads @telemetry
+full:o207216.ingest.sentry.io @ads @telemetry
+full:o207216.ingest.us.sentry.io @ads @telemetry
 full:o33249.ingest.sentry.io @ads @telemetry
 full:o33249.ingest.us.sentry.io @ads @telemetry
 full:openai.qualtrics.com @ads
