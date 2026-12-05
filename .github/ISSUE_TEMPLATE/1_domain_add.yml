@@ -1,0 +1,76 @@
+name: Domain inclusion request
+description: Request adding domains to an existing or new list.
+title: "[Domain Add] "
+labels:
+  - domain request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the domain list. Please provide one request per issue where possible.
+
+        Before submitting, check whether the domains already appear in the repository and whether an existing list is a suitable fit.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: Briefly describe the organization, service, or reason these domains belong together.
+      placeholder: "Example: Domains operated by Example Company"
+    validations:
+      required: true
+
+  - type: textarea
+    id: domains
+    attributes:
+      label: Domains to add
+      description: |
+        Enter one domain per line. Include only the necessary parent domains; subdomains are generally covered by their parent.
+      placeholder: |
+        example.com
+        example.net
+    validations:
+      required: true
+
+  - type: input
+    id: target-list
+    attributes:
+      label: Proposed list
+      description: Existing list name, or a suggested name if you believe a new list is needed.
+      placeholder: "example-company"
+    validations:
+      required: true
+
+  - type: textarea
+    id: categories
+    attributes:
+      label: Relevant categories
+      description: List relevant existing categories, if known, one per line.
+      placeholder: |
+        category-dev
+        category-ecommerce
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or source
+      description: Link to an official page or other source supporting the association between these domains and the proposed list.
+      placeholder: "https://example.com/about"
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale and potential impact
+      description: Explain why the domains should be included and note any relevant context.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that these domains are not already present in the relevant list.
+          required: false
+        - label: I listed domains one per line and avoided unnecessary subdomains.
+          required: false
+        - label: I considered whether the domains fit an existing list and relevant categories.
+          required: false
