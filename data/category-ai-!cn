@@ -23,7 +23,6 @@ include:xai
 include:youmind
 include:zencreator
 
-
 # CodeRabbit
 coderabbit.ai
 coderabbit.gallery.vsassets.io
@@ -46,6 +45,10 @@ typesafe.ai
 # Kimi/Moonshot
 kimi.ai
 moonshot.ai
+
+# Venice
+venice.ai
+veniceai-status.com
 
 abliteration.ai
 agentclientprotocol.com
