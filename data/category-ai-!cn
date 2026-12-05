@@ -5,6 +5,7 @@ include:comfy
 include:cursor
 include:elevenlabs
 include:envato
+include:foundtechllc
 include:github-copilot
 include:google-deepmind
 include:groq
