@@ -22,6 +22,7 @@ include:xai
 include:youmind
 include:zencreator
 
+
 # CodeRabbit
 coderabbit.ai
 coderabbit.gallery.vsassets.io
