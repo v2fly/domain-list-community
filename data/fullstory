@@ -1,0 +1,7 @@
+fsty.io
+fullstory.com
+full:analytics.staging.fsty.io @telemetry
+full:edge.fullstory.com @telemetry
+full:rs.fullstory.com @telemetry
+full:edge.eu1.fullstory.com @telemetry
+full:rs.eu1.fullstory.com @telemetry
