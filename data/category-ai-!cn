@@ -20,6 +20,7 @@ include:poe
 include:windsurf
 include:xai
 include:youmind
+include:zencreator
 
 # CodeRabbit
 coderabbit.ai
