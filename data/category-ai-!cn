@@ -14,6 +14,7 @@ include:huggingface
 include:jetbrains-ai
 include:liveperson
 include:manus
+include:meili
 include:meta-ai
 include:openai
 include:perplexity
