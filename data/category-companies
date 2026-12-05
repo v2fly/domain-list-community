@@ -85,6 +85,7 @@ include:plex
 include:progress
 include:qnap
 include:qualcomm
+include:queueit
 include:qwant
 include:razer
 include:regru
