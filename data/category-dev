@@ -3,6 +3,7 @@ include:android
 include:apple-dev
 include:archlinux
 include:bootstrap
+include:boldgrid
 include:braveux
 include:canonical
 include:category-container
