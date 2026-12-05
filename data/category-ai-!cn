@@ -2,6 +2,7 @@ include:anthropic
 include:bytedance-ai-!cn
 include:cerebras
 include:comfy
+include:copilot
 include:cursor
 include:elevenlabs
 include:envato
@@ -30,12 +31,6 @@ coderabbit.gallery.vsassets.io
 # Cohere
 cohere.ai
 cohere.com
-
-# Copilot
-copilot-stg.com
-copilot.cloud.microsoft
-copilot.com
-copilot.microsoft.com
 
 # DeepWiki
 deepwiki.com
