@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and usage help
+    url: https://github.com/v2fly/domain-list-community/discussions
+    about: Use Discussions for questions that are not domain inclusion or deletion requests.
