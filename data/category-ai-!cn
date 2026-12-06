@@ -4,6 +4,7 @@ include:bolt
 include:bytedance-ai-!cn
 include:cerebras
 include:chairesearch
+include:charactertechnologies
 include:comfy
 include:copilot
 include:cursor
