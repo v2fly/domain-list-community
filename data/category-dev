@@ -54,6 +54,7 @@ include:rust
 include:scala
 include:sentry
 include:sourcehut
+include:stackblitz
 include:stackexchange
 include:strikingly
 include:termux
