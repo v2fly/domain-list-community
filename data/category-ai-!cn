@@ -24,6 +24,7 @@ include:liveperson
 include:manus
 include:meili
 include:meta-ai
+include:mainfunc
 include:openai
 include:perplexity
 include:poe
