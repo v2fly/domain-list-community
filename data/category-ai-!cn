@@ -12,6 +12,7 @@ include:cursor
 include:elevenlabs
 include:envato
 include:foundtechllc
+include:fullcast
 include:github-copilot
 include:google-deepmind
 include:groq
