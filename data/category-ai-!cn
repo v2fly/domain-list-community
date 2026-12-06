@@ -19,6 +19,7 @@ include:github-copilot
 include:google-deepmind
 include:groq
 include:heygen
+include:higgsfield
 include:huggingface
 include:jetbrains-ai
 include:liveperson
