@@ -3,6 +3,7 @@ include:blackforestlabs
 include:bolt
 include:bytedance-ai-!cn
 include:cerebras
+include:chairesearch
 include:comfy
 include:copilot
 include:cursor
