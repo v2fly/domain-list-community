@@ -5,6 +5,7 @@ include:bytedance-ai-!cn
 include:cerebras
 include:chairesearch
 include:charactertechnologies
+include:civitai
 include:comfy
 include:copilot
 include:cursor
