@@ -24,6 +24,9 @@ include:xai
 include:youmind
 include:zencreator
 
+# Adobe
+firefly.adobe.com
+
 # CodeRabbit
 coderabbit.ai
 coderabbit.gallery.vsassets.io
