@@ -1,5 +1,6 @@
 include:anthropic
 include:blackforestlabs
+include:bolt
 include:bytedance-ai-!cn
 include:cerebras
 include:comfy
