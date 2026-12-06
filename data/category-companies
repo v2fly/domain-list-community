@@ -23,6 +23,7 @@ include:carrotquest
 include:chairesearch
 include:chegg
 include:cisco
+include:civitai
 include:cloudcone
 include:collabora
 include:comodo
@@ -129,7 +130,6 @@ include:category-remote-control
 auth0.com
 auslogics.com
 bitreplica.com
-civitai.com
 crunchbase.com
 fussengroup.com @cn
 porkbun.com
