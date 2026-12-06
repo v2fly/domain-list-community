@@ -18,6 +18,7 @@ include:gammatech
 include:github-copilot
 include:google-deepmind
 include:groq
+include:heygen
 include:huggingface
 include:jetbrains-ai
 include:liveperson
