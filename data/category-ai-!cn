@@ -21,6 +21,7 @@ include:groq
 include:heygen
 include:higgsfield
 include:huggingface
+include:jani
 include:jetbrains-ai
 include:liveperson
 include:manus
