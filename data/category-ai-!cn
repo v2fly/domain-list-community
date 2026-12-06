@@ -10,6 +10,7 @@ include:comfy
 include:copilot
 include:cursor
 include:elevenlabs
+include:elicit
 include:envato
 include:foundtechllc
 include:fullcast
