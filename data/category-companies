@@ -33,6 +33,8 @@ include:drweb
 include:duolingo
 include:envybox
 include:faronics
+include:foxit @!cn
+include:fullstory
 include:genotek-ru
 include:giffgaff
 include:gigabyte
@@ -83,9 +85,11 @@ include:plex
 include:progress
 include:qnap
 include:qualcomm
+include:queueit
 include:qwant
 include:razer
 include:regru
+include:revenuehero
 include:rostelecom
 include:salesforce
 include:samsung
@@ -111,6 +115,8 @@ include:verizon
 include:vultr
 include:westerndigital
 include:wisekey
+include:worldhostgroup
+include:wolken
 include:xtom
 include:yahoo
 include:yandex
@@ -120,6 +126,10 @@ include:zscaler
 include:category-remote-control
 
 auth0.com
+auslogics.com
+bitreplica.com
 civitai.com
+crunchbase.com
 fussengroup.com @cn
 porkbun.com
+startech.com

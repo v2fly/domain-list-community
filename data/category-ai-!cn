@@ -2,9 +2,11 @@ include:anthropic
 include:bytedance-ai-!cn
 include:cerebras
 include:comfy
+include:copilot
 include:cursor
 include:elevenlabs
 include:envato
+include:foundtechllc
 include:github-copilot
 include:google-deepmind
 include:groq
@@ -12,6 +14,7 @@ include:huggingface
 include:jetbrains-ai
 include:liveperson
 include:manus
+include:meili
 include:meta-ai
 include:openai
 include:perplexity
@@ -19,6 +22,7 @@ include:poe
 include:windsurf
 include:xai
 include:youmind
+include:zencreator
 
 # CodeRabbit
 coderabbit.ai
@@ -27,12 +31,6 @@ coderabbit.gallery.vsassets.io
 # Cohere
 cohere.ai
 cohere.com
-
-# Copilot
-copilot-stg.com
-copilot.cloud.microsoft
-copilot.com
-copilot.microsoft.com
 
 # DeepWiki
 deepwiki.com
@@ -49,33 +47,50 @@ typesafe.ai
 kimi.ai
 moonshot.ai
 
+# Venice
+venice.ai
+veniceai-status.com
+
+abliteration.ai
 agentclientprotocol.com
 anythingllm.com
 arena.ai
 artificialanalysis.ai
+augmentcode.com
+character.ai
 chutes.ai
 clawhub.ai
+cleus.ai
 cline.bot
 commandcode.ai
 context7.com
 crewai.com
+deepshi.ai
 devin.ai
 diabrowser.com
 diabrowser.engineering
 dify.ai
 dreamgen.com
 duck.ai
+easywithai.com
+factory.ai
+factory.com
+freedomgpt.com
+gab.ai
 gateway.ai.cloudflare.com
 h2o.ai
+keenable.ai
 kiro.dev
 langchain.com
 lmstudio.ai
 lovart.ai
 magnific.com
 midjourney.com
+miniapps.ai
 minimax.io
 mistral.ai
 mozilla.ai
+noble.ai
 notegpt.io
 nousresearch.com
 novelai.net
@@ -86,10 +101,13 @@ opencode.ai
 openrouter.ai
 openspec.dev
 plannotator.ai
+qualtrics.com
 qoder.com
 sider.ai
 spicywriter.com
 syntx.ai
 talkai.info
 tapnow.ai
+thatsnoble.com
 tripo3d.ai
+unrestricted.chat
