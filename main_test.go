@@ -1347,10 +1347,11 @@ func TestRun(t *testing.T) {
 			setFlag(t, outputDir, filepath.Join(root, cmp.Or(tc.outputDir, "out")))
 			setFlag(t, outputName, cmp.Or(tc.outputName, "dlc.dat"))
 			setFlag(t, exportLists, tc.exportLists)
-			setFlag(t, datProfile, "")
+			profile := ""
 			if tc.datProfile != "" {
-				*datProfile = filepath.Join(root, tc.datProfile)
+				profile = filepath.Join(root, tc.datProfile)
 			}
+			setFlag(t, datProfile, profile)
 
 			var err error
 			output := captureStdout(t, func() { err = run() })
