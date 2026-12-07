@@ -19,6 +19,9 @@ var (
 	exportLists = flag.String("exportlists", "", "Lists to be exported, separated by ',' (empty for _all_)")
 )
 
+// osExit is replaced in tests, so that main can be tested in-process.
+var osExit = os.Exit
+
 type GeoSites struct {
 	Sites   []*router.GeoSite
 	SiteIdx map[string]int
@@ -170,6 +173,6 @@ func main() {
 	flag.Parse()
 	if err := run(); err != nil {
 		fmt.Printf("[Fatal] critical error: %v\n", err)
-		os.Exit(1)
+		osExit(1)
 	}
 }

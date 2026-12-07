@@ -71,6 +71,9 @@ const (
 	maxLabelLen  int = 63  // Maximum length of a label of a domain name
 )
 
+// osExit is replaced in tests, so that main can be tested in-process.
+var osExit = os.Exit
+
 func makeProtoList(listName string, entries []*Entry) *router.GeoSite {
 	site := &router.GeoSite{
 		CountryCode: listName,
@@ -172,6 +175,8 @@ func (gs *GeoSites) assembleDat(task DatTask) error {
 				}
 			}
 		}
+	default:
+		return fmt.Errorf("invalid mode %q", task.Mode)
 	}
 
 	protoBytes, err := proto.Marshal(geoSiteList)
@@ -411,7 +416,10 @@ func (p *Processor) loadData(listName string, path string) error {
 			pl.Entries = append(pl.Entries, entry)
 		}
 	}
-	return scanner.Err()
+	if err := scanner.Err(); err != nil {
+		return fmt.Errorf("error in %q at line %d: %w", path, lineIdx+1, err)
+	}
+	return nil
 }
 
 func isMatchAttrFilters(entry *Entry, incFilter *Inclusion) bool {
@@ -630,6 +638,6 @@ func main() {
 	flag.Parse()
 	if err := run(); err != nil {
 		fmt.Printf("[Fatal] critical error: %v\n", err)
-		os.Exit(1)
+		osExit(1)
 	}
 }
