@@ -38,6 +38,7 @@ include:java
 include:jetbrains
 include:jfrog
 include:kubernetes
+include:lovable
 include:microsoft-dev
 include:mongodb
 include:nginx
