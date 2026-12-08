@@ -27,6 +27,11 @@ jobs:
           go-version-file: test/go.mod
           cache-dependency-path: test/go.sum
 
+      - name: Run tests
+        run: |
+          cd test || exit 1
+          go test -v -cover -race ./...
+
       - name: Build .dat and .yml
         run: |
           [ -d ./base/data/ ] && [ -d ./test/data/ ] || exit 1
