@@ -25,6 +25,7 @@ include:huggingface
 include:jani
 include:jetbrains-ai
 include:liveperson
+include:lovable
 include:manus
 include:meili
 include:meta-ai
