@@ -1,3 +1,4 @@
+include:aiplayground
 include:anthropic
 include:blackforestlabs
 include:bolt
