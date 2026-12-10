@@ -1,5 +1,6 @@
-# This file contains domains of all ads/tracking providers,
-# including both the domains that serves ads/tracking, and the domains of providers themselves.
+# This file contains domains of all ads providers,
+# including both the domains that serves ads, and the domains of providers themselves.
+# Some domains in this list may also serve for tracking.
 include:category-ads
 
 include:addthis
