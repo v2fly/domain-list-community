@@ -1,5 +1,5 @@
-# This file contains domains that clearly serving for ads or tracking.
-# We cannot separate ads and tracking domains clearly, so they are mixed together.
+# This file contains domains that clearly serving for ads.
+# Some tracking domains are mixed together, because we cannot separate certain domains clearly.
 include:category-ads-ir
 
 include:36kr @ads
@@ -46,6 +46,7 @@ include:picacg @ads
 include:pikpak @ads
 include:pixiv @ads
 include:qihoo360 @ads
+include:qingtingfm @ads
 include:rostelecom @ads
 include:samsung @ads
 include:sber @ads
