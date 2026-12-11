@@ -1,0 +1,19 @@
+modal-cdn.com
+modal.com
+modal.dev
+modal.direct
+modal.domains
+modal.host
+modal.run
+modal2.com
+
+# Blob storage & assets
+8cdf3b0bd0a082498a6d5be7e355f6b1.r2.cloudflarestorage.com
+e29e5794c3a8abd52b1549c7703408b1.r2.cloudflarestorage.com
+full:modal-blobs.s3-accelerate.amazonaws.com
+full:modal-blobs.s3.amazonaws.com
+full:modal-blobs.s3.us-east-1.amazonaws.com
+full:modal-gvisor-logs.s3.amazonaws.com
+full:modal-gvisor-logs.s3.us-east-1.amazonaws.com
+full:modal-public-assets.s3.amazonaws.com
+full:modal-public-assets.s3.us-east-1.amazonaws.com
