@@ -132,6 +132,7 @@ func (gs *GeoSites) assembleDat(task DatTask) error {
 	switch task.Mode {
 	case ModeAll:
 		geoSiteList.Entry = gs.Sites
+
 	case ModeAllowlist:
 		allowedIdxes := make([]int, 0, len(task.Lists))
 		for _, list := range task.Lists {
@@ -151,6 +152,7 @@ func (gs *GeoSites) assembleDat(task DatTask) error {
 		for i, idx := range allowedIdxes {
 			geoSiteList.Entry[i] = gs.Sites[idx]
 		}
+
 	case ModeDenylist:
 		deniedMap := make(map[int]bool, len(task.Lists))
 		for _, list := range task.Lists {
@@ -172,6 +174,9 @@ func (gs *GeoSites) assembleDat(task DatTask) error {
 				}
 			}
 		}
+
+	default:
+		return fmt.Errorf("invalid task mode %q", task.Mode)
 	}
 
 	protoBytes, err := proto.Marshal(geoSiteList)
@@ -393,6 +398,10 @@ func (p *Processor) loadData(listName string, path string) error {
 		} else {
 			typ = strings.ToLower(typ)
 		}
+		if !dlc.SupportedRuleTypes[typ] {
+			return fmt.Errorf("unsupported rule type %q in %q at line %d", typ, path, lineIdx)
+		}
+
 		if typ == dlc.RuleTypeInclude {
 			inc, err := parseInclusion(rule)
 			if err != nil {
@@ -411,7 +420,11 @@ func (p *Processor) loadData(listName string, path string) error {
 			pl.Entries = append(pl.Entries, entry)
 		}
 	}
-	return scanner.Err()
+
+	if err := scanner.Err(); err != nil {
+		return fmt.Errorf("error in %q at line %d: %w", path, lineIdx+1, err)
+	}
+	return nil
 }
 
 func isMatchAttrFilters(entry *Entry, incFilter *Inclusion) bool {

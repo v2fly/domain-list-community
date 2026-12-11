@@ -36,33 +36,36 @@ full:ntp.ubuntu.com
 # Windows
 full:time.windows.com
 
-# NIST: https://tf.nist.gov/tf-cgi/servers.cgi
-# regexp:^((((ut1-wwv)|(ntp\-(b|d|wwv))|(time(\-(([a-e]\-(g|b))|([a-e]\-wwv)))?))\.nist\.gov)|((ntp-c|ut1-time)|(utcnist(2|3)?))\.colorado\.edu)$
-full:ut1-wwv.nist.gov
-full:ntp-b.nist.gov
-full:ntp-d.nist.gov
-full:ntp-wwv.nist.gov
-full:time.nist.gov
-full:time-a-g.nist.gov
-full:time-b-g.nist.gov
-full:time-c-g.nist.gov
-full:time-d-g.nist.gov
-full:time-e-g.nist.gov
+# NTP Services Provided by Government Agencies / Public Institutions
+## Ústav fotoniky a elektroniky AV ČR
+full:ntp.ufe.cz
+full:time.ufe.cz
+## Hong Kong Observatory
+full:stdtime.gov.hk
+full:time.hko.hk
+## NIST: https://tf.nist.gov/tf-cgi/servers.cgi
 full:time-a-b.nist.gov
-full:time-b-b.nist.gov
-full:time-c-b.nist.gov
-full:time-d-b.nist.gov
-full:time-e-b.nist.gov
+full:time-a-g.nist.gov
 full:time-a-wwv.nist.gov
+full:time-b-b.nist.gov
+full:time-b-g.nist.gov
 full:time-b-wwv.nist.gov
+full:time-c-b.nist.gov
+full:time-c-g.nist.gov
 full:time-c-wwv.nist.gov
+full:time-d-b.nist.gov
+full:time-d-g.nist.gov
 full:time-d-wwv.nist.gov
+full:time-e-b.nist.gov
+full:time-e-g.nist.gov
 full:time-e-wwv.nist.gov
-full:ntp-c.colorado.edu
-full:ut1-time.colorado.edu
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
+full:time.nist.gov
+full:ut1-wwv.nist.gov
+## National Research Council Canada
+full:time.chu.nrc.ca
+full:time.nrc.ca
+## Macao Meteorological and Geophysical Bureau
+full:time.smg.gov.mo
 
 # NTP-servers: https://ntp-servers.net/servers.html
 # regexp:^ntp[0-7]\.ntp-servers\.net$
@@ -88,6 +91,4 @@ ntp.nat.ms
 ntp.nic.cz
 ntp.ripe.net
 ntp.se
-ntp.ufe.cz
 pool.ntp.org
-time.nrc.ca
