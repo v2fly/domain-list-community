@@ -57,6 +57,7 @@ flow.google.com
 aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+full:aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 
@@ -67,7 +68,9 @@ opal.google.com
 # Antigravity
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 antigravity.google
+antigravity.google.com
 antigravity-unleash.goog
 
 # Stitch
