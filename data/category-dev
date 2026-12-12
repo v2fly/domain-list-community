@@ -3,6 +3,7 @@ include:android
 include:apple-dev
 include:archlinux
 include:bootstrap
+include:boldgrid
 include:braveux
 include:canonical
 include:category-container
@@ -21,6 +22,7 @@ include:flutter
 include:fontawesome
 include:framer
 include:freebuff
+include:gammatech
 include:gemfury
 include:gitbook
 include:github
@@ -36,6 +38,7 @@ include:java
 include:jetbrains
 include:jfrog
 include:kubernetes
+include:lovable
 include:microsoft-dev
 include:mongodb
 include:nginx
@@ -54,6 +57,7 @@ include:scala
 include:sentry
 include:sourceforge
 include:sourcehut
+include:stackblitz
 include:stackexchange
 include:strikingly
 include:termux
@@ -78,6 +82,7 @@ busybox.net
 centos.org
 chocolatey.org
 clojure.org
+cloudron.io
 cnpmjs.org
 cve.org
 cygwin.com
@@ -85,10 +90,12 @@ cython.org
 deno.com
 deno.land
 dev.to
+devkitpro.org
 elementary.io
 elixir-lang.org
 elrepo.org
 erlang.org
+explorerplusplus.com
 ffmpeg.org
 filezilla-project.org
 freebsd.org
@@ -107,6 +114,7 @@ hexdocs.pm
 imageglass.org
 ius.io
 jenkins.io
+jetmonsters.me
 js.org
 jupyter.org
 kali.org
@@ -149,11 +157,13 @@ putty.org
 r-project.org
 raspberrypi.org
 raspbian.org
+rcatheme.com
 regex101.com
 remirepo.net
 replit.com
 rockylinux.org
 rpmfusion.org
+rsjoomla.com
 scientificlinux.org
 scoop.sh
 shellcheck.net
@@ -172,6 +182,7 @@ vim.org
 wapm.io
 wasmer.io
 weblate.org
+winscp.net
 wireshark.org
 x.org
 xfce.org

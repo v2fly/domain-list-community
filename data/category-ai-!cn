@@ -1,24 +1,52 @@
+include:aiplayground
 include:anthropic
+include:blackforestlabs
+include:bolt
 include:bytedance-ai-!cn
 include:cerebras
+include:chairesearch
+include:charactertechnologies
+include:civitai
 include:comfy
+include:copilot
 include:cursor
+include:digitalscienceresearchsolutions-ai
 include:elevenlabs
+include:elicit
 include:envato
+include:foundtechllc
+include:fullcast
+include:gammatech
 include:github-copilot
+include:glimpseai
 include:google-deepmind
 include:groq
+include:heygen
+include:higgsfield
 include:huggingface
+include:jani
 include:jetbrains-ai
+include:learneo-ai
 include:liveperson
+include:lovable
+include:luka
+include:lumaai
+include:magnific-ai
 include:manus
+include:meili
 include:meta-ai
+include:mainfunc
 include:openai
 include:perplexity
+include:pixverse
 include:poe
 include:windsurf
 include:xai
 include:youmind
+include:zencreator
+
+# Adobe
+firefly.adobe.com
 
 # CodeRabbit
 coderabbit.ai
@@ -28,15 +56,21 @@ coderabbit.gallery.vsassets.io
 cohere.ai
 cohere.com
 
-# Copilot
-copilot-stg.com
-copilot.cloud.microsoft
-copilot.com
-copilot.microsoft.com
+# Consensus
+commandcode.ai
+consensus.app
+context7.com
 
 # DeepWiki
 deepwiki.com
 deepwiki.org
+
+# Exa/Metaphor
+exa.ai
+getexa.ai
+metaphor.systems
+tryexa.ai
+websets.ai
 
 # Jasper
 clipdrop.co
@@ -57,29 +91,57 @@ agentclientprotocol.com
 anythingllm.com
 arena.ai
 artificialanalysis.ai
+augmentcode.com
+base44.com
+bolt.new
+caktus.ai
+character.ai
+chatpdf.com
 chutes.ai
 clawhub.ai
+cleus.ai
 cline.bot
 commandcode.ai
 context7.com
 crewai.com
+deepshi.ai
 devin.ai
 diabrowser.com
 diabrowser.engineering
 dify.ai
 dreamgen.com
 duck.ai
+easywithai.com
+factory.ai
+factory.com
+fireflies.ai
+fireworks.ai
+freedomgpt.com
+gab.ai
 gateway.ai.cloudflare.com
 h2o.ai
+harness.io
+humata.ai
+ideogram.ai
+keenable.ai
+kindroid.ai
 kiro.dev
+kling.ai
+krea.ai
 langchain.com
+lmarena.ai
 lmstudio.ai
+lmsys.org
 lovart.ai
-magnific.com
 midjourney.com
+miniapps.ai
 minimax.io
 mistral.ai
+monica.im
 mozilla.ai
+nanobot.wiki
+napkin.ai
+noble.ai
 notegpt.io
 nousresearch.com
 novelai.net
@@ -91,9 +153,13 @@ openrouter.ai
 openspec.dev
 plannotator.ai
 qoder.com
+qualtrics.com
+recraft.ai
 sider.ai
 spicywriter.com
 syntx.ai
 talkai.info
 tapnow.ai
+thatsnoble.com
 tripo3d.ai
+unrestricted.chat

@@ -1,0 +1,23 @@
+# This category contains gambling websites (online casino)
+# Illegal or non-illegal, this is just a list.
+
+include:kkpoker
+include:nutspoker
+include:rust-clash-entertainment
+include:transtrade-casino
+
+
+# Pin-Up online casino
+# Curaçao Gaming Authority licence: OGL/2024/580/0570
+pin-up.bet
+pin-up.casino
+pin-up.world
+
+# Pin-Up sportsbook WebSocket infrastructure identified in HAR
+pin-up3u5.com
+
+# Pin-Up customer-support widget hostname identified in HAR
+pin-up.talkwus.com
+
+# Exact interface-resource hostname identified in HAR
+full:teque.cdnpo.net
