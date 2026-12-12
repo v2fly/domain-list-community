@@ -10,8 +10,11 @@ robinfrontend-pa.googleapis.com
 
 # Google AI Studio
 full:ai.google.dev
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 generativeai.google
 makersuite.google.com
@@ -57,6 +60,8 @@ flow.google.com
 aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 
@@ -67,7 +72,9 @@ opal.google.com
 # Antigravity
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 antigravity.google
+antigravity.google.com
 antigravity-unleash.goog
 
 # Stitch
