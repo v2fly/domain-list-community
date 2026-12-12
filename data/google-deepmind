@@ -27,6 +27,7 @@ gemini.google.com
 gemini.gstatic.com
 full:geminiweb-pa.clients.google.com
 full:geminiweb-pa.clients6.google.com
+clients6.google.com
 
 # Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
 full:appsgenaiserver-pa.clients.google.com
