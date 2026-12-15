@@ -21,6 +21,9 @@ include:category-retail-ru
 include:category-tech-media-ru
 include:category-travel-ru
 
+# Russian businesses
+tandem-group.pro
+
 # Russian companies
 include:beget
 include:bitrix
