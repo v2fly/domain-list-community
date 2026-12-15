@@ -25,7 +25,6 @@ doh.iqiyi.com @ads
 
 # Kuaishou
 hdns.ksyun.com @ads
-kuaishou.httpdns.pro @ads
 
 # Meituan
 httpdns.meituan.com @ads
@@ -47,6 +46,7 @@ httpdns.ocloud.oppomobile.com @ads
 dns.weixin.qq.com @ads
 dns.weixin.qq.com.cn @ads
 httpdns.kg.qq.com @ads
+httpdns.pro @ads
 
 # HeyTap
 httpdns.ocloud.heytapmobi.com @ads
@@ -63,7 +63,6 @@ httpdns.cctv.com @ads
 httpdns.danuoyi.tbcache.com @ads
 httpdns.gslb.yy.com @ads
 httpdns.kwd.inkuai.com @ads
-httpdns.pro @ads
 httpdns.volcengineapi.com @ads
 httpdns.yunxindns.com @ads
 httpdns.zhihu.com @ads
