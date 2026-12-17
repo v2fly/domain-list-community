@@ -97,6 +97,7 @@ full:sync.itunes.apple.com @cn
 full:tf-feedback.itunes.apple.com @cn
 full:universal-activity-service.itunes.apple.com @cn
 full:upp.itunes.apple.com @cn
+full:sandbox.itunes.apple.com @cn
 
 # The rules below are from https://github.com/felixonmars/dnsmasq-china-list/blob/master/apple.china.conf
 full:bag-cdn.itunes-apple.com.akadns.net @cn
