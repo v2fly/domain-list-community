@@ -4,7 +4,13 @@ include:eset
 include:kaspersky
 include:symantec
 
+# Avast
+avast.co.jp
 avast.com
+avast.ru
+avast.ua
+avcdn.net
+
 avg.com
 avira.com
 bitdefender.com

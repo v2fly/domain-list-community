@@ -13,9 +13,9 @@ include:gaijin
 include:gamesplanet
 include:garena
 include:gog
+include:greenmangaming
 include:hoyoverse
 include:humblebundle
-# Dead include:illusion
 include:itchio
 include:konami
 include:lowiro
@@ -49,6 +49,7 @@ include:xbox
 include:ynoproject
 include:yostar
 
+alienwarearena.com
 amdgaming.com
 chunkbase.com
 dinopoloclub.com
@@ -60,6 +61,8 @@ ficgs.com
 fitgirl-repacks.site
 game-repack.site
 gamebanana.com
+isthereanydeal.com
+illgames.jp
 joinsquad.com
 loverslab.com
 minecraft.wiki
@@ -74,6 +77,7 @@ offworldindustries.net
 optifine.net
 papermc.io
 planetminecraft.com
+playerauctions.com
 prismlauncher.org
 protondb.com
 quiltmc.org

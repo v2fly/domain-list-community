@@ -20,8 +20,10 @@ include:broadcom
 include:canon
 include:canva
 include:carrotquest
+include:chairesearch
 include:chegg
 include:cisco
+include:civitai
 include:cloudcone
 include:collabora
 include:comodo
@@ -33,7 +35,11 @@ include:drweb
 include:duolingo
 include:envybox
 include:faronics
+include:foxit @!cn
+include:fullcast
+include:fullstory
 include:genotek-ru
+include:gendigital
 include:giffgaff
 include:gigabyte
 include:gmo-internet
@@ -55,10 +61,12 @@ include:intuit
 include:ixsystems
 include:kakao
 include:kaspersky
+include:learneo
 include:lg
 include:logitech
 include:louisvuitton
 include:mailru-group
+include:magnific
 include:megafon
 include:meta
 include:microsoft
@@ -83,9 +91,11 @@ include:plex
 include:progress
 include:qnap
 include:qualcomm
+include:queueit
 include:qwant
 include:razer
 include:regru
+include:revenuehero
 include:rostelecom
 include:salesforce
 include:samsung
@@ -111,6 +121,8 @@ include:verizon
 include:vultr
 include:westerndigital
 include:wisekey
+include:worldhostgroup
+include:wolken
 include:xtom
 include:yahoo
 include:yandex
@@ -120,6 +132,9 @@ include:zscaler
 include:category-remote-control
 
 auth0.com
-civitai.com
+auslogics.com
+bitreplica.com
+crunchbase.com
 fussengroup.com @cn
 porkbun.com
+startech.com
