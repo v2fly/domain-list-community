@@ -1,0 +1,60 @@
+name: Domain deletion request
+description: Request removing domains from a list.
+title: "[Domain Delete] "
+labels:
+  - domain request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping maintain the domain list. Please provide one request per issue where possible.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: Briefly explain what should be removed and why.
+      placeholder: "Example: These domains are no longer operated by Example Company"
+    validations:
+      required: true
+
+  - type: textarea
+    id: domains
+    attributes:
+      label: Domains to remove
+      description: Enter one domain per line.
+      placeholder: |
+        example.com
+        example.net
+    validations:
+      required: true
+
+  - type: input
+    id: target-list
+    attributes:
+      label: List containing these domains
+      description: Name of the list where the domains currently appear, if known.
+      placeholder: "example-company"
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or source
+      description: Link to a source supporting the removal request, if available.
+      placeholder: "https://example.com/about"
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Reason for removal
+      description: Explain why these entries should be removed. Include any relevant context or potential impact.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that the domains are present in the list I identified.
+          required: false
