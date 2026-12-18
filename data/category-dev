@@ -55,6 +55,7 @@ include:ruby
 include:rust
 include:scala
 include:sentry
+include:sourceforge
 include:sourcehut
 include:stackblitz
 include:stackexchange
