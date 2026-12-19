@@ -20,20 +20,29 @@ aztask.cn @cn
 azure-api.cn @cn
 azure-api.net
 azure-apihub.cn @cn
+azure-apihub.us
+azure-apim.net
 azure-automation.cn @cn
+azure-automation.net
 azure-connectedvehicles-stage.cn @cn
 azure-connectedvehicles.cn @cn
 azure-devices-int.net
 azure-devices-provisioning.cn @cn
 azure-devices.cn @cn
 azure-devices.net
+azure-e2e.com
+azure-intapp.net
 azure-mobile.cn @cn
 azure-mobile.net
+azure-preview.com
 azure-sphere.com
+azure-stage.net
 azure-test.net
 azure.cn @cn
 azure.com
 azure.net
+azure.us
+azureapp-int.net
 azurecomcdn.net
 azurecomm.net
 azurecontainer.io
@@ -43,6 +52,7 @@ azurecosmosdb.info
 azurecosmosdb.net
 azurecr-test.cn @cn
 azurecr.cn @cn
+azurecr.io
 azuredatabricks.net
 azuredevopslaunch.com
 azuredigitaltwin.com
@@ -54,21 +64,27 @@ azureedge-test.net
 azureedge.net
 azureedge.us
 azurefd.net
+azurefd.us
+azuregov-dns.us
 azurehdinsight.cn @cn
 azureiotcentral.com
 azureiotsolutions.com
 azureiotsuite.cn @cn
 azureiotsuite.com
+azurelbs.com
 azuremresolver.cn @cn
 azureplanetscale.info
 azureplanetscale.net
 azureprivatedns.cn @cn
 azurerms.cn @cn
+azurerms.com
 azuresandbox.cn @cn
 azureserviceprofiler.com
 azuresmartspaces.net
 azurestackvalidation.com
 azurestaticapps.net
+azuresynapse.net
+azurewebsite.net
 azurewebsites.net
 b2clogin.cn @cn
 b3itech.cn @cn
