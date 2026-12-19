@@ -61,6 +61,7 @@ include:thelinuxfoundation
 include:tilda
 include:unity
 include:v8
+include:vercel
 include:webflow
 include:wix
 include:wordpress
