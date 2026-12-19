@@ -52,6 +52,7 @@ include:ruby
 include:rust
 include:scala
 include:sentry
+include:sourceforge
 include:sourcehut
 include:stackexchange
 include:strikingly
@@ -60,6 +61,7 @@ include:thelinuxfoundation
 include:tilda
 include:unity
 include:v8
+include:vercel
 include:webflow
 include:wix
 include:wordpress
@@ -155,6 +157,7 @@ rockylinux.org
 rpmfusion.org
 scientificlinux.org
 scoop.sh
+shadcn.com
 shellcheck.net
 shields.io
 sqlite.org

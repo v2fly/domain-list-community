@@ -12,6 +12,7 @@ wwwapplemusic.com
 music.apple.com
 
 # Domains and services below are available in China mainland
+full:amp-api-edge.media.apple.com @cn
 full:amp-api-edge.music.apple.com @cn
 full:amp-api.music.apple.com @cn
 full:js-cdn.music.apple.com @cn

@@ -38,14 +38,8 @@ include:bridgestone
 include:tesla
 include:volvo
 
-# Bank & Finance
+# Bank & Finance & Payment
 include:category-finance
-include:mastercard
-include:paypal
-include:softbank
-include:visa
-## アプリペイ
-app-pay.jp
 
 # CDN companies & Services
 include:category-cdn-!cn
@@ -220,7 +214,6 @@ include:sb
 include:setapp
 include:sharethis
 include:slideshare
-include:sourceforge
 include:squareup
 include:startpage
 include:steemit
@@ -231,7 +224,6 @@ include:trello
 include:tumblr
 include:tutanota
 include:twilio
-include:vercel
 include:zendesk
 include:zeplin
 include:zoho

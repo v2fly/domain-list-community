@@ -108,6 +108,7 @@ vladlink.ru        # Vladlink
 mcc250.pub.3gppnetwork.org # Mobile IMS
 
 # Other services
+1440.space         # Russian aerospace company
 3ebra.net          # Zebra Net Bureau, web development agency
 apptrackpets.com   # Pet GPS tracker service (Yandex Cloud, reg.ru)
 chat2desk.com      # Omnichannel communications platform and chat center
@@ -115,9 +116,10 @@ flomni.com         # Omnichannel communications platform
 foto-planeta.com   # Photo encyclopedia of settlements
 gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
 hostland.ru        # Russian hosting provider
+imob.is            # Fromni URL shortener
 litres.ru          # E-book and audiobook service
-meteoinfo.ru       # Hydrometeorological Center of Russia
 megabitus.com      # Russian internet connection quality measurement service
+meteoinfo.ru       # Hydrometeorological Center of Russia
 ngenix.net         # NGENIX is a Russian provider of acceleration and security services for public web resources
 nplus1.ru          # N+1, popular science magazine
 ognihome.com       # OGNI HOME resident portal
@@ -130,10 +132,16 @@ robohall.tech      # Robohall, creative engineering and robotics studio (Moscow,
 srv-hub.org        # Website builder
 t1.cloud           # Russian cloud storage provider
 taxsee.com         # Taxi for business (self-employed drivers)
+tiwi.pro           # Service for beauty professionals
 vigo.tech          # Vigo, network and content delivery quality monitoring
 vimu.tv            # Vimu Media Player
 yourgood.app       # CRM for small business
 zapishu.me         # Online booking and CRM service for private specialists
+
+# edna (Russian CPaaS/messaging vendor)
+edna.id
+edna.io
+edna.ru
 
 ## eXpress corporate messenger
 corp.express
