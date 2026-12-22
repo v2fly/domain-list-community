@@ -1,0 +1,5 @@
+# Default BitTorrent DHT bootstrap nodes of qBittorrent
+# https://github.com/qbittorrent/qBittorrent/blob/ecf20004cb3a681fa35a803ea8d97f1b7a9c32c8/src/base/bittorrent/sessionimpl.cpp#L136
+full:dht.libtorrent.org
+full:dht.transmissionbt.com
+full:router.bt.ouinet.work
