@@ -261,3 +261,12 @@ full:tracker.zum.bi
 full:ttk2.nbaonlineservice.com
 full:udp-tracker.shittyurl.org
 full:xtremewrestlingtorrents.net
+
+# Bootstrap Nodes
+full:dht.ftorrent.com
+full:dht.libtorrent.org
+full:dht.transmissionbt.com
+full:dht.wifi.pps.univ-paris-diderot.fr
+full:router.bittorrent.com
+full:router.bt.ouinet.work
+full:router.utorrent.com
