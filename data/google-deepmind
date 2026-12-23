@@ -10,8 +10,11 @@ robinfrontend-pa.googleapis.com
 
 # Google AI Studio
 full:ai.google.dev
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 generativeai.google
 makersuite.google.com
@@ -22,6 +25,13 @@ bard.google.com
 gemini.google
 gemini.google.com
 gemini.gstatic.com
+full:geminiweb-pa.clients.google.com
+full:geminiweb-pa.clients6.google.com
+
+# Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
+full:appsgenaiserver-pa.clients.google.com
+full:appsgenaiserver-pa.clients6.google.com
+full:appsgenaiserver-pa.googleapis.com
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -32,6 +42,9 @@ full:daily-cloudcode-pa.googleapis.com
 # NotebookLM
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
+labstailwind.pa.googleapis.com
+notebook.google
+notebook.google.com
 notebooklm.google
 notebooklm.google.com
 
@@ -43,9 +56,12 @@ jules.google.com
 labs.google
 labs.google.com
 flow.google
+flow.google.com
 aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 
@@ -56,8 +72,16 @@ opal.google.com
 # Antigravity
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 antigravity.google
+antigravity.google.com
 antigravity-unleash.goog
 
 # Stitch
 stitch.withgoogle.com
+
+# Gemma
+gemma.ai
+
+# Google Search AI Mode
+g.ai

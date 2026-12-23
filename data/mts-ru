@@ -2,11 +2,13 @@ mts-ws.net
 mts.ru
 mymts.ru
 
+# Moscow City Telephone Network (MGTS)
+mgts.ru
+spd-mgts.ru
+
 # Ads and tracking
 a.mts.ru @ads
 obs.mts.ru @ads
-
-# Ecosystem
 
 ## Finance
 dbo-dengi.online
@@ -20,3 +22,6 @@ kion.ru
 ## ON Media (MTS Media)
 mtsmedia.ru
 on-media.ru
+
+# MTS-link, a video-conference application
+mts-link.ru

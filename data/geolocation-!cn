@@ -3,7 +3,7 @@
 # AI Chat
 include:category-ai-!cn
 
-# Advertisment & Analytics
+# Advertisement & Analytics
 include:pubmatic
 include:taboola
 
@@ -15,11 +15,8 @@ include:category-anticensorship
 include:category-proxy-tunnels
 
 # Art & Design & Photography
-include:artstation
 include:dribbble
 include:dyna
-include:flickr
-include:fonts
 include:fontsinuse
 include:gettyimages
 include:glyphs
@@ -41,16 +38,8 @@ include:bridgestone
 include:tesla
 include:volvo
 
-# Bank & Finance
+# Bank & Finance & Payment
 include:category-finance
-include:dowjones
-include:mastercard
-include:paypal
-include:softbank
-include:stripe
-include:visa
-## アプリペイ
-app-pay.jp
 
 # CDN companies & Services
 include:category-cdn-!cn
@@ -87,7 +76,6 @@ include:edx
 include:egghead
 include:embl
 include:freecodecamp
-include:kaggle
 include:khanacademy
 include:laracasts
 include:libgen
@@ -109,7 +97,10 @@ include:zotero
 ankiuser.net
 ankiweb.net
 chemequations.com # 线上化学方程式！
+full:courses.myecnu.org # ECNU·课栈
+divdyn.com
 geogebra.org
+githubhelp.com
 wolframalpha.com
 
 # Entertainment & Games & Music & Podcasts & Videos
@@ -138,9 +129,6 @@ include:streamable
 include:category-forums
 include:category-social-media-!cn
 
-# IPFS
-include:category-ipfs
-
 # Media & News & Press
 include:category-media
 include:pugpig
@@ -151,10 +139,7 @@ include:category-orgs
 # Porn
 include:category-porn
 
-# Religion
-include:falungong
-
-# Services & Softwares
+# Services & Software
 include:category-android-app-download
 include:category-antivirus
 include:category-browser-!cn
@@ -173,7 +158,6 @@ include:rsshub-3rd
 include:accuweather
 include:adblock
 include:adblockplus
-include:addthis
 include:addtoany
 include:adguard
 include:aptoide
@@ -185,7 +169,6 @@ include:chatango
 include:cloudconvert
 include:contentful
 include:cuttly
-include:digitalocean
 include:disqus
 include:duckduckgo
 include:easylist
@@ -195,6 +178,7 @@ include:evernote
 include:faststone
 include:feedly
 include:figma
+include:flyio
 include:gofundme
 include:gravatar
 include:hcaptcha
@@ -229,22 +213,17 @@ include:reurl
 include:sb
 include:setapp
 include:sharethis
-include:shopify
 include:slideshare
-include:sourceforge
 include:squareup
 include:startpage
 include:steemit
 include:svp
-include:test-ipv6
 include:tex
 include:tidelift
 include:trello
 include:tumblr
 include:tutanota
 include:twilio
-include:vercel
-include:wix
 include:zendesk
 include:zeplin
 include:zoho
@@ -329,7 +308,6 @@ include:huanghuagang
 include:lavteam
 include:mcdonalds
 include:rb
-include:reagroup
 include:scenesource
 include:starbucks
 include:tsquare

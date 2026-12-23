@@ -69,9 +69,9 @@ m12.vc
 a-msedge.net
 aka.ms
 ankarazirvesi2018.com
-applicationinsights.io
-applicationinsights.net
-aria.ms
+applicationinsights.io @telemetry
+applicationinsights.net @telemetry
+aria.ms @telemetry
 asp.net
 aspnetcdn.com
 binads.com
@@ -90,6 +90,7 @@ cortanaskills.com
 crmdynint-gcc.com
 crmdynint.com
 crossborderexpansion.com
+data.microsoft.com @telemetry
 docs.com
 dynamics.cn @cn
 dynamics.com
@@ -203,6 +204,7 @@ msftconnecttest.com
 msfteducation.ca
 msftncsi.com
 msftnet.org
+msftstatic.com
 msgamesresearch.com
 msgamestudios.com
 mshome.net
@@ -277,6 +279,7 @@ t-msedge.net
 tailwindtraders.com
 techhub.ms
 tfsallin.net
+telemetry.microsoft.com @telemetry
 translatetheweb.com
 unlocklimitlesslearning.com
 userpxt.io
@@ -304,6 +307,7 @@ yammer.com
 # CDN
 skype-edf.akadns.net
 skypedata.akadns.net
+full:aurora-customization-usw2.lithium.com
 full:img-prod-cms-rt-microsoft-com.akamaized.net
 full:img-s-msn-com.akamaized.net
 full:mwf-service.akamaized.net
@@ -316,7 +320,7 @@ full:statics-marketingsites-wcus-ms-com.akamaized.net
 clarity.ms @ads
 microsoftads.com @ads
 msads.net @ads
-nelreports.net @ads
+nelreports.net @ads @telemetry
 
 # Domains and services below are available in China mainland
 # Use in config file like this: "geosite:microsoft@cn"
@@ -371,6 +375,5 @@ full:surface.download.prss.microsoft.com @cn
 full:surface.downloads.prss.microsoft.com @cn
 full:vlportal.download.prss.microsoft.com @cn
 full:volic.download.prss.microsoft.com @cn
-full:vscode.download.prss.microsoft.com @cn
 full:vz.download.prss.microsoft.com @cn
 full:windbg.download.prss.microsoft.com @cn

@@ -21,17 +21,26 @@ include:category-network-security-cn
 # Social Media
 include:category-social-media-cn
 
-# Advertisment & Analytics
+# Advertisement & Analytics
 include:getui
 include:growingio
 include:jiguang
 
-# LinkFlow
+## 倍业科技
+bayescom.com
+## iCC Grow 粤ICP备2021138554号-1
+icc.link
+## LinkFlow
 linkflowtech.com
-# 北京贵士信息科技有限公司
+## openinstall
+openinstall.com
+openinstall.io
+## 北京贵士信息科技有限公司
 qchannel03.cn
-# 神策数据
+## 神策数据
 sensorsdata.cn
+## 听云
+tingyun.com
 
 # category-httpdns-cn is mainly for advertising purpose
 include:category-httpdns-cn
@@ -47,19 +56,41 @@ include:everbright
 include:pingan @-!cn
 include:taikang
 
+## 太平洋保险
+aaic.com.cn
+cpic.com.cn
+cpiccdn.com
+## 中国保险行业协会
+iachina.cn
+
 ## 北汽金融
 baicaf.com
 ## 航财通·校园付
 cc-pay.cn
+## 畅捷支付
+chanpay.com
 ## 橙券
 51106.cn
 chengquan.cn
+## 汇付天下
+cloudpnr.com
+huifu.com
+## 国联安基金
+cpicfunds.com
 ## 易鑫金融
 daikuan.com
+## 智付支付
+dinpay.com
 ## 嘟噜支付
 dulupay.com
+## 汇付宝
+heepay.com
 ## 合利宝
 helipay.com
+## 惠民汇付
+hmhpay.com
+## 新生支付
+hnapay.com
 ## 徽商期货有限责任公司
 hsqh.net
 ## 盒子支付
@@ -70,19 +101,31 @@ joinpay.com
 keruyun.com
 ## 乐惠-微信支付
 lehuipay.com
-## 上海陆金所
-lu.com
-lufax.com
-lufaxcdn.com
-## 融360
-rong360.com
+## 连连
+lianlian.com
+lianlianpay.com
+## 招联消费金融
+mucfc.com
 ## 银豹收银系统
 pospal.cn
+## 趣店
+qudian.com
+## 融360
+rong360.com
+## 盛付通
+shengpay.com
 ## 上海付费通
 shfft.com
 ## 收钱吧
 shouqianba.com
 wosaimg.com
+## 联动优势
+umfintech.com
+umpay.com
+## 易宝支付
+yeepay.com
+## 银盛支付
+ysepay.com
 
 # CDN or SDWAN
 include:category-cdn-cn
@@ -147,11 +190,18 @@ cjyun.org
 ## 安徽大家网络科技
 cnwza.cn
 govwza.cn
+## 金和网络
+iuoooo.com
 ## 顶想云
 kancloud.cn
 topthink.com
+## 木疙瘩
+mugeda.com
 ## 新空云
 newaircloud.com
+## 无码科技
+nocode.com
+readhub.cn
 ## 趣看科技
 quklive.com
 ## 广州润雨科技有限公司 粤ICP备19052839号
@@ -165,6 +215,8 @@ szhdy.com
 300.cn
 thefastfile.com
 thefastimg.com
+## 有连云
+youliancloud.cn
 
 # E-commerce
 include:58tongcheng
@@ -187,6 +239,8 @@ include:ziroom
 
 ## 无忧易售
 51selling.com
+## 凡米克思 FURMIX（江苏艾格家具）
+aigefurniture.com
 ## 爱回收
 aihuishou.com
 ## 唯品会
@@ -200,16 +254,37 @@ azz.net
 btghotels.com
 bthhotels.com
 homeinns.com
+## 欣欣旅游网
+cncn.com
+cncnimg.cn
+## 得力集团
+deli-tools.com
+delicloud.com
+jslink.com
+nbdeli.cn
+nbdeli.com
 ## 嘀嗒出行
 didachuxing.com
 didapinche.com
 ## 多点新鲜
 dmall.com
 dmallcdn.com
+## 上海法至科技
+echooai.com
+fazhipro.com
+saasfz.com
+## 房天下/搜房网
+fang.com
+soufun.com
+soufun.com.cn
+soufunimg.com
 ## 大润发
 feiniu.com
 fn-mart.com
 rt-mart.com.cn
+## 找法网
+findlaw.cn
+findlawimg.com
 ## 微店
 geilicdn.com
 weidian.com
@@ -224,6 +299,10 @@ huazhucorp.com
 hworld.com
 ## 货摊网
 huotan.net
+## 闪送/北京同城必应
+ishansong.com
+## 机电之家
+jdzj.com
 ## 齐家网
 jia.com
 ## 锦江国际
@@ -245,6 +324,12 @@ linkheer.com
 ## 法律快车
 lawtime.cn
 lawtimeimg.com
+## 鲁班到家
+lbdj.com
+## 领星（跨境电商亚马逊ERP）
+lingxing.com
+## 卢米埃影院
+lumiai.com
 ## 慢慢买
 manmanbuy.com
 ## 美物清单
@@ -271,12 +356,19 @@ tuniu.net
 tuniucdn.com
 ## 设计知外
 ucppt.com
+## 西部数码
+west.cn
 ## 瞎买
 xiamai.net
+## 啄木鸟家庭维修
+xiujiadian.com
+zmn.cn
 ## 亚朵
 yaduo.com
 ## 诸葛找房
 zhuge.com
+## 紫鸟浏览器
+ziniao.com
 
 # Forums
 include:b3log
@@ -304,6 +396,8 @@ kdslife.com # 宽带山
 klpbbs.com # 苦力怕论坛
 mala.cn # 麻辣社区
 mcbbs.net # MCBBS论坛
+mydigit.cn # 数码之家
+netbig.top # 网大论坛
 pcbeta.com # 远景论坛
 right.com.cn # 恩山论坛
 tianya.net # 天涯社区
@@ -337,6 +431,11 @@ winos.me # WINOS 精简社区
 
 # Healthcare
 include:category-hospital-cn
+## 快速问医生
+120ask.com
+120askimages.com
+## 兔灵-药品价格315网
+315jiage.cn
 ## 39健康网
 39.net
 ## 安徽药品人才网
@@ -346,16 +445,37 @@ biomart.cn
 dxy.com
 dxy.cn
 dxycdn.com
+## 博禾医生
+bohe.cn
+baikemy.com
 ## 薄荷健康
 boohee.com
+## 巢内网
+chaonei.com
 ## 春雨医生
 chunyu.mobi
 chunyuyisheng.com
+## 壹心理
+countsheep.cn
+xinli001.com
+## 中国医药信息查询平台
+dayi.org.cn
+## 宁波全网云医疗
+eword.cn
 ## 好大夫在线
 haodf.com
 hdfimg.com
+## 方舟健客
+jianke.com
+tianditao.com
+## 健康之路/医护网
+jkzlrs.com
+yihu.com
+yihuimg.com
 ## 江苏健康通
 jsehealth.com
+## 医脉通
+medlive.cn
 ## 民福康
 39yst.com
 mfk.com
@@ -364,12 +484,22 @@ miaoshou.net
 miaoshoucdn.com
 ## 仁科医疗科技有限公司服务域名，为北大口腔和一些其他国内医院小程序提供服务
 mingxuan.store
+## 中国医药创新促进会
+phirda.com
+## 山西省预约诊疗服务平台
+sxyygh.com
 ## 爱问医生
 wenwo.com
+## 闻康健康/寻医问药网
+wkimg.com
+xywy.com
+xyxy.net
 ## 牙医管家
 yayi360.com
 ## 有来医生
 youlai.cn
+## 肿瘤界
+zhongliujie.com
 
 # Party and government offices & Public units
 12315.cn
@@ -378,18 +508,52 @@ youlai.cn
 12377.cn
 gov.cn
 mil.cn
+## 杭州市民卡
+96225.com
 ## 中华全国总工会
 acftu.org
+## 重庆数字资源集团
+bigdatacq.com
+## 游戏产业网-游戏工委
+cgigc.com.cn
+## 中国疾病预防控制中心
+chinacdc.cn
 ## 中国气象局
 cma.cn
+## 国家认证认可监督管理委员会
+cnca.cn
 ## 政务和公益机构域名注册管理中心
 conac.cn
+## 中国人事考试网
+cpta.com.cn
+## 数字重庆政务科技有限公司 & 新渝快办业务域名
+cqdcg.com
+## 重庆市绿色能源发展有限公司
+cqge.com.cn
+## 重庆市道路运输事务中心
+cqsdlys.cn
+cqyyxc.com
+## 数字郑州科技有限公司
+digitalcnzz.com
+## 国家林业和草原局自然保护区研究中心
+fnrrc.com
+## 重庆市规划设计研究院
+gpzshq.cn
+## 人社通
+m12333.cn
+si12333.cn
 ## 中央气象台
 nmc.cn
+# 中国人民银行征信中心
+pbccrc.org.cn
 ## 中国互联网联合辟谣平台
 piyao.org.cn
 ## 中国红十字会
 redcross.org.cn
+## 宿迁市宿豫区启明金融调解中心
+sqqmtj.com
+## 中国文明网
+wenming.cn
 ## 中国殡葬网
 zgbznet.com.cn
 ## 中国记协网
@@ -397,7 +561,7 @@ zgjx.cn
 
 # Public transportation
 ## 中国国际航空
-include:airchina
+include:airchina @-!cn
 ## 海南航空
 include:hainanairlines
 ## 长安航空
@@ -413,6 +577,7 @@ springairlines.com
 ## 华夏航空
 chinaexpressair.com
 ## 中国南方航空
+csair.cn
 csair.com
 ## 中国联合航空
 flycua.com
@@ -443,6 +608,78 @@ urumqi-air.com
 ## 厦门航空
 xiamenair.com
 
+## Metro
+### 北京地鐵 (from 京ICP备12042668号)
+bjsubway.com
+### 佛山地鐵 (from 粤ICP备10009365号)
+fmetro.net
+### 福州地鐵 (from 闽ICP备16012495号)
+fzmtr.com
+### 廣州地鐵 (from 粤ICP备16116973号)
+gzmtr.cc
+gzmtr.cn
+gzmtr.com
+gzmtrticket.com
+yoyoticket.com
+### 杭州地鐵 (from 浙ICP备11050664号)
+hzmetro.cn
+hzmetro.com
+hzmetro.com.cn
+hzmetro.net
+xn--ces58mzziik1c.com
+### 廈門地鐵 (from 闽ICP备12004272号)
+i-amtr.com
+xmgdjt.com.cn
+xmgdjt.net
+xmgdjt.net.cn
+### 京港地鐵 (from 京ICP备06071032号)
+mtr.bj.cn
+### 港鐵（深圳）(from 粤ICP备10034134号)
+mtrsz.com.cn
+### 上海地鐵 (from 沪ICP备16013416号)
+shmetro.com
+### 深圳地鐵 (from 粤ICP备11086602号)
+shenzhenmc.com
+szmc.net
+
+## Tram
+### 深圳市現代有軌電車 (from 粤ICP备17075895号)
+szlhtram.com
+
+## 北京市政交通一卡通
+bmac.com.cn
+## 重庆通卡
+cqtk.com.cn
+## 羊城通 (from 粤ICP备05075419号)
+cyctapp.cn
+cyctapp.com
+gzyct.com
+gzyctyxgs.cn
+yangct.cn
+## 東莞通 (from 粤ICP备14100465号)
+dongguantong.com.cn
+## 岭南通 (from 粤ICP备2021033103号)
+gdpass.com
+lingnanpass.com
+## 北京如意行
+ruubypay.com
+## 上海都市旅游卡 (from 沪ICP备17021439号)
+sctcd.com
+shanghaipass.com.cn
+## 上海公共交通卡 (from 沪ICP备17034709号)
+sptcc.com
+## 深圳通
+shenzhentong.com
+## 厦门e通卡 (from 闽ICP备05020919号)
+xmecard.com
+
+## 中国交通通信信息中心
+cttic.cn
+
+## 一些钱包 app 里手机交通卡供应商
+nfcos.cn
+snowballtech.com
+
 ## 中国民航局
 caac.gov.cn
 ## 信天游（航空电子客票验真）
@@ -460,8 +697,6 @@ variflight.com
 12306.cn
 95306.cn
 ccrgt.com
-## 北京市政交通一卡通
-bmac.com.cn
 ## 车来了
 chelaile.net.cn
 ## 活力智汇/高铁管家/航班管家
@@ -499,6 +734,9 @@ lubiao.wiki
 nlc.cn
 ## 四川省文物考古研究院
 sckg.com
+## 微科普
+wkepu.cn
+wkepu.com
 ## 温州市图书馆
 wzlib.cn
 ## 中国大百科全书
@@ -508,7 +746,7 @@ zjlib.cn
 ## 志愿汇
 zyh365.com
 
-# Services & Softwares
+# Services & Software
 include:category-ai-cn
 include:category-collaborate-cn
 include:category-documents-cn
@@ -554,9 +792,17 @@ include:zdns
 include:zhangtao
 include:zhubajie
 
+## 驱动人生
+160.com
+## 53客服
+53kf.com
 ## 容联七陌 客服 营销
 7moor-fs1.com
 7moor.com
+## 九五云客服
+95ykf.com
+## 重庆安运科技股份有限公司
+aaej.cn
 ## 在意空气
 air-matters.com
 ## Hover Translate #3854
@@ -574,11 +820,18 @@ yingyonghui.com
 ## 问答库
 asklib.com
 ## 拓竹科技
-bambulab.com
+bambulab.cn
+makerworld.com.cn
 bblmw.com
 ## BOSS 直聘
 bosszhipin.com
 zhipin.com
+## 草料二维码
+caoliao.net
+clewm.net
+cli.im
+## Choiceform 巧思科技
+choiceform.com
 ## 下厨房
 chuimg.com
 xiachufang.com
@@ -595,6 +848,8 @@ deepepg.com
 kookong.com
 ## 滴答清单
 dida365.com
+## 数英
+digitaling.com
 ## 豆果美食
 douguo.com
 douguo.net
@@ -607,6 +862,15 @@ duiba.com.cn
 easyliao.com
 ## 旷视科技（人脸识别）
 faceid.com
+faceplusplus.com.cn
+megvii.com
+## FilmOrigin 影源
+filmorigin.com
+## FinClip
+finclip.com
+## 快猫星云（Flashcat / Flashduty） 京ICP备2021036185号
+flashcat.cloud
+flashduty.com
 ## 方正字库
 foundertype.com
 ## 发现报告
@@ -624,6 +888,8 @@ lebo.cn
 lebo.com.cn
 lebo.top
 mirrorcast.cn
+## 婚礼纪
+hunliji.com
 ## 货拉拉
 huolala.cn
 ## 火绒
@@ -644,8 +910,21 @@ ireader.com
 zhangyue.com
 zhangyue01.com
 zhangyuecdn.com
+## 亲笔签 电子签名
+isigning.cn
+isigning.com
+## 兼职猫
+jianzhimao.com
 ## 职友集
 jobui.com
+## 逸创云客服
+kf5.com
+## 鹿用
+luyong.com
+## 美洽客服
+meiqia.com
+meiqiacloud.com
+meiqiausercontent.com
 ## 美食天下
 meishichina.com
 meishitx.com
@@ -659,11 +938,11 @@ ntalker.com
 paidui.com
 ## 深信服
 sangfor.com.cn
+## 世强硬创平台
+sekorm.com
 ## 心知天气
 sencdn.com
 seniverse.com
-## 声网
-shengwang.cn
 ## 实习僧
 shixiseng.com
 sxsimg.com
@@ -671,13 +950,19 @@ xiaoyuanzhao.com
 ## 智齿客服
 sobot.com
 soboten.com
+zhichi.com
 ## TaCool SSL 酷证书
 tacool.com
 ## 重庆阅品科技
 tianqi.com
 tianqistatic.com
+## 途虎养车
+tuhu.cn
+tuhu.org
 ## Via 浏览器
 viayoo.com
+## 卫瓴科技
+weiling.cn
 ## 微盟
 weimob.com
 weimobdc.com
@@ -685,8 +970,16 @@ weimobdc.com
 wenjuan.com
 ## X 浏览器
 xbext.com
+## 小鹅通
+xeknow.com
+xiaoe-tech.com
+xiaoeknow.com
 ## 印象笔记
 yinxiang.com
+## 用友网络科技
+yonyou.com
+yonyoucloud.com
+yybip.com
 ## 云片
 yunpian.com
 ## 鱼泡直聘
@@ -712,6 +1005,29 @@ include:chinapost
 include:petrochina
 include:sinopec
 
+## 国家电网
+95598.cn
+95598pay.com
+echargenet.com
+esgcc.com.cn
+sgcc.com.cn
+## 南方电网
+csg.cn
+ecsg.com.cn
+poweremarket.com
+
+## 中国中铁
+crecg.com
+
+## 新华书店
+winshare.com.cn
+winxuan.com
+winxuancdn.com
+xhmedia.com
+xhsd.com
+xhsdzd.com
+xinhuashudian.com
+
 # Tech companies & Orginations
 include:aisiku # 北京艾斯酷科技有限公司
 include:akiko # 秋子酱科技
@@ -725,6 +1041,7 @@ include:bytedance @-!cn
 include:didi @-!cn
 include:dingdatech # 叮哒出行(杭州金通互联科技有限公司)
 include:dji
+include:focuschina # 焦点科技
 include:gree
 include:haier
 include:hikvision
@@ -745,6 +1062,7 @@ include:netease @-!cn
 include:oppo @-!cn
 include:qianxin
 include:qihoo360
+include:skyworth
 include:sumkoo #北京尚古创新科技有限公司
 include:tcl
 include:tencent @-!cn
@@ -789,6 +1107,9 @@ anquan.org
 hackernews.cc
 knownsec.com
 yunaq.com
+## 梆梆安全
+bangcle.com
+everisker.com
 ## 曹操出行
 caocao.com.cn
 caocaokeji.cn
@@ -801,10 +1122,20 @@ vcgapi.com
 cvte.com
 maxhub.com
 seewo.com
+## 上海互盾信息科技/迅捷PDF
+daotudashi.com
+xunjiepdf.com
+## 小天才/步步高
+eebbk.com
+eebbk.net
+okii.com
 ## 飞牛
 fnnas.com
 fnnas.net
 fnos.net
+## 公牛集团
+gongniu.cn
+gongniukaiguan.net
 ## 咕咕数据
 gugudata.com
 ## 二三四五
@@ -831,15 +1162,30 @@ kaadas.com
 lulian.cn
 ugnas.cloud
 ugnas.com
+## 九号公司
+ninebot.com
+segwayrobotics.com
 ## 微步在线 / 步刻科技
 onedns.net
 #safeskill.cn
 shellpub.com
 threatbook.cn
 threatbook.com
+## 奔图打印
+pantum.cn
 ## 千图网
 58pic.com
 qiantucdn.com
+## 老板电器
+robam.com
+shoprobam.com
+## 享道出行
+saicmobility.com
+## T3出行
+t3go.cn
+## 小拉出行
+xiaolachuxing.com
+xlcx.cn
 ## 新片场
 xinpianchang.com
 xpccdn.com
@@ -873,7 +1219,9 @@ osbdf.com
 boce.com # 拨测 闽ICP备11028257号-28
 chaziyu.com # 滇ICP备2024035496号
 fofa.info # Fofa网站测绘（华顺信安）
+i4.cn # 爱思助手
 icplishi.com # 粤ICP备20009057号
+ip.cn # IP.cn 查询网
 ip138.com # ip138查询网
 ipchaxun.com # 滇ICP备2024035496号
 ipchaxun.net # 粤ICP备20009057号
@@ -883,8 +1231,10 @@ ipshudi.com # IP属地查询
 itdog.cn # itdog网站工具箱
 iwangding.com # 网丁网络测速
 rdnsdb.com # 闽ICP备15009794号
+shipxy.com # 船讯网 京ICP备11024593号-2
 tol.vip # 沪ICP备2022013949号-3
 webmasterhome.cn # 站长之家
+youbianku.com # 邮编库
 
 # 主页导航
 ## 氪主页
@@ -901,6 +1251,8 @@ imsyy.com
 ## Infinity Pro
 infinitynewtab.com
 inftab.com
+## 极光Tab
+jgtab.link
 ## 可可牛导航
 kekeniu.com
 ## 青柠起始页
@@ -933,9 +1285,6 @@ ycrx360.com
 114piaowu.com
 114shouji.com
 119you.com
-123juzi.com
-123juzi.net
-123u.com
 1637.com
 16888.com
 16rd.com
@@ -947,9 +1296,11 @@ ycrx360.com
 1nongjing.com
 1ting.com
 1zhe.com
+20130123.com # 深圳市掌信传媒
 2265.com
 2288.org
 258.com
+25mao.com # 粤ICP备17115456号-2
 263.net
 289.com
 2cto.com
@@ -973,6 +1324,7 @@ ycrx360.com
 365dmp.com
 3733.com
 3d66.com
+3dwhere.com # 鲁ICP备09007355号-4
 3h3.com
 3type.cn
 3yx.com
@@ -988,18 +1340,24 @@ ycrx360.com
 51gaifang.com
 51hejia.com
 51jingying.com
+51kandianshi.com # 苏ICP备10008205号-11
 51meishu.com
 51yes.com
 5253.com
 52hxw.com
+52jiawei.com # lanyun.net
 52miji.com
+52muban.com # 粤ICP备2020135806号-2
 52pk.com
+52youzai.com # 沪ICP备18001352号-3
 52z.com
-53kf.com
 55.com
+55555.ink # 琼ICP备2023002894号-1
 5577.com
 55bbs.com
+56tvc.com # 冀ICP备2024095542号-1
 5bite.com
+5ddd.com # 粤ICP备2023020469号-2
 5fun.com
 5gzm.net
 5khouse.com
@@ -1011,6 +1369,7 @@ ycrx360.com
 72byte.com
 7down.com
 7po.com
+7sef.com # 蜀ICP备17032697号-1
 7x24cc.com
 7xdown.com
 818ps.com
@@ -1018,17 +1377,16 @@ ycrx360.com
 84399.com
 885.com
 8m2.net
-900.la
 900cha.com # 冀ICP备2024081752号-2
 917.com
 91danji.com
 91shenfan.com # 苏ICP备18043773号
-95508.com
 9553.com
 962.net
 9718.com
 99166.com
 998.com
+998tool.com # 黔ICP备2024032117号-2
 999d.com
 99danji.com
 9ht.com
@@ -1036,7 +1394,11 @@ ycrx360.com
 a9vg.com
 acetaffy.club # 粤ICP备2022042304号
 acepanel.net # 津ICP备2022009678号-1
+acgdraw.com # 湘ICP备16008280号-1
+adhuanxiao.com # 京ICP备2024063371号-1
+adosmo.com # 浙ICP备18000384号-2
 adxvip.com
+afeica.com # 粤ICP备2022092546号-1
 afzhan.com
 agrantsem.com
 aidream.website # 粤ICP备2023062793号-3
@@ -1052,20 +1414,24 @@ alittle-tea.com
 allyes.com
 anfensi.com
 anruan.com
+anvnjmc.com # 京ICP备2025111416号-22
+anycubic.com # 粤ICP备17062658号-2
 aotrip.net
 aoyou.com
 apk3.com
 apk8.com
 aplaybox.com
+appracle.com # 粤ICP备17084964号-9
 arpun.com
+atticus.vip # 苏ICP备2021025652号-1
 awstme.top # 浙ICP备2024120639号
 babytree.com
 babytreeimg.com
 baidufree.com
 baifendian.com
-baihe.com
 baixing.com
 baixing.net
+baiyishequ.com # 湘ICP备18009856号-2
 bamenzhushou.com
 bangongziyuan.com
 baoxianshichang.com
@@ -1079,6 +1445,7 @@ benmi.com
 berui.com
 bestopview.com
 biancheng.net
+biaoda.me # 沪ICP备2023028878号-10
 bibaodao.com
 bidchance.com
 biddingx.com
@@ -1095,17 +1462,23 @@ bochaai.com # 浙ICP备2025165343号-4
 bojianger.com
 bokecc.com
 boosj.com
+bowenkj.com # 蜀ICP备09010985号-17
+boyuemobile.com # 琼ICP备16003259号-1
 btgtravel.com
+bvmlt.top # 粤ICP备2025445830号-1
 cabbagebox.com
 caijingwu.com
 caiyun.com
 cang.com
+canghaiip.com # 皖ICP备2024030830号-2
 cardbaobao.com
 carnoc.com
+cdut.top # 蜀ICP备15026594号-1
 cecdc.com
 cecport.com
 centanet.com
 cerambath.org
+cg3da.com # 渝ICP备2022008889号-1
 chachaba.com
 changba.com
 chaojituzi.net
@@ -1117,7 +1490,6 @@ chememall.com # 津ICP备2021007710号-1
 chessease.net # 京ICP备15045948号-2
 china-chair.com
 china-nengyuan.com
-china.com
 chinacache.com
 chinacache.net
 chinachugui.com
@@ -1140,28 +1512,32 @@ chuansongme.com
 chujingapp.com # 湘ICP备2022023629号-1
 chushi.cool # 黑ICP备2023007238号-2
 chushou.tv
-chuyu.me # 浙ICP备17002125 Dism++官网
 city8.com
 cjol.com
+clangcn.com # 黑ICP备16002903号-1
 clouddn.com
 cloudxns.com
 cnanzhi.com
 cnepub.com
 cnlaw.net
+cnppa.org # 京ICP备05086076号-1
 cocodiy.com
 code666.com
 codeloop.top # 渝ICP备2023015627号-1
 cofeed.com
+coffee-iot.com # 苏ICP备2025230558号-2
 cofool.com
 coindog.com
 comfylink.com # 粤ICP备2023090978号
 cone-x.com # 粤ICP备17150598号
 contentchina.com
+coros.com # 粤ICP备14054014号-3
 cpppf.org
 cr173.com
 crsky.com
 csbew.com
 csmjzs.com
+csqaq.com # 粤ICP备2023062546号-1
 csslcloud.net
 ctiforum.com
 ctsbw.com
@@ -1169,6 +1545,7 @@ cubead.com
 cwxzx.com
 cyagen.com
 cybtc.com
+cydiabc.top # 豫ICP备19039225号-1
 cyts.com
 dadajiasu.com
 dadighost.com
@@ -1188,6 +1565,7 @@ dazijia.com
 dcdkjx.com
 dd373.com
 ddooo.com
+ddzn.tech # 豫ICP备17002330号-2
 dedecms.com
 deepinos.org
 develenv.com
@@ -1208,11 +1586,13 @@ dogedoge.com
 dongao.com
 dongguantoday.com
 dopa.com
+dothantech.com # 沪ICP备12032439号-1
 douxie.com
 downcc.com
 downxia.com
 downyi.com
 dreams-travel.com
+drvceo.com # 粤ICP备16002774号-8
 duomai.com
 duoshuo.com
 duote.com
@@ -1227,14 +1607,17 @@ easiu.com
 eastsoo.com
 eayyou.com
 ebico.com
+eceshi.com # 豫ICP备2022003071号-3
 ecjobhome.com
 eeyy.com
 eflycloud.com
 emarbox.com
 emumax.com
+englibrary.com # 京ICP备2024063499号-1
 enterdesk.com
 eoeandroid.com
 eolink.com
+erocraft.com # 闽ICP备15010612号-1
 et0731.com # 湘ICP备20014608号-1
 excelbbx.net # 粤ICP备16023683号-1
 excelhome.net
@@ -1247,37 +1630,52 @@ fangxiaoer.com
 fanxian.com
 fastapi.net
 feiniaomy.com
+feizhiyi.com # 京ICP备2022003976号-1
+fengsutb.com # 鲁ICP备17049695号-1
 fengxian110.com
+fffff.games # 苏ICP备2022004384号-1
 fhldns.com
 fimmu.com
 finchina.com
 fixdown.com
+fofuai.com # 粤ICP备2025416511号-1
 fqjob.net
+fsjiaoyubang.com # 粤ICP备2021041726号-3
 fugetech.com
+funmob.top # 京ICP备2024060488号-1
 fuwj.com
 fxxz.com
 fzaqjy.com
+fzwqq.com # 蜀ICP备19018133号-3
+gaishitongshu.com # 粤ICP备19054075号-1
 game234.com
 gamepp.com # 蜀ICP备2023004459号-4
-gaodun.com
-gaoshouyou.com
+gaojiua.com # 京ICP备2022012130号-1
 gaoxiaojob.com
 gdjdxy.com
 gdliontech.com
 gdrc.com
 geektool.top # 极客Tool 蜀ICP备2024086015号-2
+gei6.com # 苏ICP备12063221号-7
+gelaiyun.net # 闽ICP备2025091442号-2
 gezida.com
+ghoxz.com # 京ICP备2023011471号-2
+giecds.com # 粤ICP备19103570号-1
 gifpay.com # 苏ICP备2021037684号-1
 globrand.com
 gm86.com
+gmoj.net # 粤ICP备19099631号-1
 gmz88.com
 gobasearcher.com
 gold678.com
 golue.com
 gongxiangcj.com
+googoc.com # 粤ICP备20001166号-2
 goosail.com
+gootho.com # 沪ICP备2023018816号-1
 goufw.com
 greenxiazai.com
+gseen.com # 湘ICP备2020022462号-1
 gtags.net
 guabu.com
 guaiguai.com
@@ -1293,6 +1691,7 @@ gvgoo.com # 湘ICP备17004131号-1
 gwdang.com
 gxb.io
 gzcqs.com
+gzjkoa.com # 粤ICP备13090175号-1
 gzwanju.com
 h5uc.com
 hack520.com
@@ -1302,6 +1701,8 @@ haishun.com
 hanboshi.com
 handanjob.com
 hangjiayun.com
+hanqiuming888.com # 鄂ICP备2026027193号-1
+haojieyun.com # 鲁ICP备2023012684号-1
 haolietou.com
 haote.com
 haoyouyinxiang.com
@@ -1315,18 +1716,21 @@ henha.com
 henkuai.com
 herostart.com
 hezuvip.com # 皖ICP备2021015677号-2
+higgsweb.com # 蜀ICP备2020034814号-2
 hiido.com
-hitokoto.cn
+hijin.vip # 沪ICP备19030579号-1
+hiocloud.com # 浙ICP备2020040255号-2
 hiyd.com
 hktheone.com
 hn-cbec.com
+hnchasing.com # 湘ICP备13002754号-2
 hnrcsc.com
 hnyuyuhui.com
 hollycrm.com
-homeinns.com
 homekoo.com
 hongsanban.com
 hongyuanqh.com
+hotjob.cn # 沪ICP备10000326号-6
 houdao.com
 houyuantuan.com
 hprtupgrade.com # 闽ICP备17017244号-4
@@ -1336,6 +1740,8 @@ huize.com
 hujia.org
 huochepiao.com
 huocheso.com
+hwbim.com # 沪ICP备10215432号-3
+hwzuku.com # 沪ICP备10215432号-4
 hxfy888.com
 hxsd.com
 hybiome.com # 苏ICP备13012891号-1
@@ -1343,14 +1749,16 @@ iask.com
 ibuychem.com
 icaidao.com
 ichangtou.com
+idazhe.net # 陕ICP备20011867号-1
 idongdong.com
+ifengmap.com # 浙ICP备2021004879号-1
+igpsport.com # 鄂ICP备13000514号-1
 ijiandao.com
 ijingyi.com # 粤ICP备2025452707号-5
 ikafan.com
 im2maker.com
 im-cc.com
 imacos.top # 黑苹果屋 滇ICP备20000138号-1
-imgcdc.com
 imooc.com
 indeedpower.com # 沪ICP备17014357号-3
 indienova.com
@@ -1376,7 +1784,6 @@ jianzhi8.com
 jiaodong.net
 jiasuhui.com
 jiathis.com
-jiayuan.com
 jiazhao.com
 jiemeng8.com
 jikexueyuan.com
@@ -1385,6 +1792,7 @@ jinianbi.com
 jinse.com
 jinti.com
 jisuxia.com
+jiucaishuo.com # 津ICP备16003845号-1
 jiuzhilan.com
 jj20.com
 jkbl.com
@@ -1394,41 +1802,48 @@ jobjm.com
 jsrdgg.com
 jsyks.com
 juefeng.com
+julebu.co # 京ICP备2024090955号-1
 julive.com
-juwan.com
-juxia.com
-jyimg.com
 k366.com
 kaifubiao.com
+kaijiacloud.com # 闽ICP备15018608号-20
 kaipanhong.com # 粤ICP备2026012599号-1
 kaixin001.com
 kameng98.com
 kantianqi.net
 kanzhun.com
 kaopu001.com
+kcttpa.com # 皖ICP备2026006852号-3
 kejet.net
-kf5.com
+keyoo.com # 粤ICP备11037858号-3
 kimiss.com
 kingdee.com
+kiwiot.com # 粤ICP备14028808号-1
 kiyuu.club # 沪ICP备2022004023号-1
 kkzj.com
+kmeila.com # 浙ICP备17007890号-2
 kouclo.com
 koudai.com
 koudai8.com
 kq7.com
 kuaaa.com
+kuaicha888.com # 粤ICP备2024259763号-2
 kuaihou.com
 kuaiji.com
+kudashi.com # 浙ICP备12022366号-10
+kukongjian.com # 浙ICP备16010401号-8
 kuqin.com
 kuyiso.com
 lady8844.com
 lanhuapp.com
+lanyun.net # 京ICP备11028363号-4
 laomaotao.net
 laomaotao.org
 lascn.net
 lawxp.com
 leangoo.com
 leanote.com
+leelen.com # 闽ICP备09020435号-1
 leiting.com
 leju.com
 leturich.org
@@ -1447,39 +1862,49 @@ linsn.com
 linuxidc.com
 liqucn.com
 liulanqi.net
+liunn.com # 粤ICP备16003335号-2
 liuxiaoer.com
 live800.com
 liweijia.com
 lixinger.com
 lkkbrand.com
 longhoo.net
+longmenshuju.com # 京ICP备14040435号-1
 longre.com
 longzhu.com
 lotpc.com
 loupan.com
+loveutips.com # 粤ICP备15011739号-1
+lsbj365.com # 浙ICP备2022032995号-2
 lunwengo.net
 luyouqi.com
+lvfapiao.com # 沪ICP备11021229号-10
 lvmama.com
 lvsexitong.com # 陇ICP备15000477号-1 绿色系统
 lxway.com
+lyihub.com # 粤ICP备2024250280号-1
 maisanqi.com
 manhuatai.com
 mapbar.com
+mashangfangxin.com # 冀ICP备15020852号-3
 mayi.com
 mayihr.com
 mblyun.com # 蜀ICP备2021030029号-1
 mcbang.com
 mdpda.com
 mechina.org
+megawords.cc # 沪ICP备2024095475号-1
 meifang.com
+meijian.com # 浙ICP备16010401号-5
 meika360.com
 meilishuo.com
 meimingteng.com
-meiqia.com
+metax-tech.com # 沪ICP备2020031767号-1
 meloong.com # 蜀ICP备2024111431号
 mengtuoshi.wang
 miaobolive.com
 miaozhen.com
+mifeng.plus # 沪ICP备18021381号-6
 mifon.com # 鄂B2-20080076-9
 mijisou.com
 mikecrm.com
@@ -1489,27 +1914,34 @@ miyatech.com
 mjia.cc
 mmbang.com
 mmbang.info
+modaiyun.com # 浙ICP备12022366号-11
 mofang.com
 mofazhu.com
 mokahr.com
 moleecel.com
 moocollege.com
 mop.com
+mrtdephoto.net # 粤ICP备10020005号-2
 msanjia.com
 mscbsc.com
+mslmc.net # 粤ICP备2023129252号-3
 mukewang.com
 mumayi.com
 muomou.com
 muzhiwan.com
 mydown.com
+myshopex.com # 湘ICP备12010245号-1
 myshow360.net
 myyx618.com
 naixuecha.com
+neihang.net # 鄂ICP备2023020036号-1
 netbian.com
 netzz.net # 鲁ICP备2022014279号-3
 newasp.net
 newbandeng.com
 newyx.net
+nicezhuanye.com # 京ICP备14014908号-1
+nlyd.club # 鲁ICP备2025157011号-2
 noknok.cn
 nowscore.com
 nruan.com
@@ -1530,12 +1962,18 @@ onlinedown.net
 onlinesjtu.com
 onlylady.com
 opdown.com
+openevai.com # 苏ICP备2024092536号-1
+orence.net # 滇ICP备2024024433号-4
 oupeng.com
+ourschool.cc # 沪ICP备16014031号-8
 p2peye.com
 p5w.net
 paipaibang.com
 paopaoche.net
+paperang.com # 粤ICP备2023029972号-10
 pc6.com
+pcsoft.com.cn
+pcwatch.com # 藏ICP备17000062号-12
 peccn.com
 pgzs.com
 pharmacodia.com
@@ -1546,8 +1984,11 @@ pingxx.com
 pintu360.com
 pipaw.com
 pipaw.net
+pixcheese.com # 闽ICP备2023024039号-2
+ppt28.com # 浙ICP备2021016136号-3
 pptbest.com
 pubyun.com
+pwithe.com # 粤ICP备14074374号-1
 qc188.com
 qcds.com
 qd8.com
@@ -1556,13 +1997,17 @@ qh24.com
 qiangbus.com
 qianjia.com
 qianlima.com
+qianuni.com # 京ICP备16011828号-12
 qiaobutang.com
 qie.tv
 qifeiye.com
 qijiayoudao.net
+qingjiansoft.com # 粤ICP备2025497372号-1
+qinglue.com # 黑ICP备16006175号-4
 qingsongchou.com
 qiumibao.com
 qizuang.com
+qjmotorlink.com # 浙ICP备2022007007号-1
 qqddc.com
 qqgexingqianming.com
 qqrizhi.com
@@ -1572,7 +2017,9 @@ qtmojo.com
 qudong.com
 qugame.com
 qunjielong.com # 桂ICP备14006138号-2
+redenmc.com # 京ICP备2021010288号-6
 rockyenglish.com
+royqh.net # 京ICP备14031613号-1
 rtbasia.com
 ruan8.com
 ruiwen.com
@@ -1581,11 +2028,15 @@ rzrc114.com
 saibo.com
 sanwen.net
 sast.fun
+scbaijia.com # 蜀ICP备19000043号-1
 scdng.com
 scoregg.com
 scratch5.com # 粤ICP备19139956号-5
+scyol.com # 蜀ICP备05014943号-1
 sczsxx.com
+senachina.com # 粤ICP备2021006420号-1
 senlinjimore.com # 鲁ICP备20001333号 森林集
+senmuse.com # 赣ICP备2023016010号-3
 shang360.com
 shangc.net
 shanghairc.com
@@ -1601,7 +2052,7 @@ shengdaosoft.com
 shenmayouxi.com
 sheui.com
 shijiexia.com
-shmetro.com
+shineacc.com # 苏ICP备15050341号-2
 shoujihuifu.com
 shouyoubus.com
 shssp.org # 沪ICP备16053588号
@@ -1628,6 +2079,7 @@ springtour.com
 ssports.com
 starbaby.cc
 starbaby.com
+stkfanli.com # 鲁ICP备2021027142号-1
 sun0769.com
 sunrtb.com
 supermap.com
@@ -1642,18 +2094,21 @@ talk-cloud.net # 京ICP备17018423号-1
 tangeche.com
 tao123.com
 taoche.com
+tcp5.com # 蜀ICP备14017611号-2
 te5.com
 tenxcloud.com
 tggfl.com # 粤ICP备20037988号-1
+thinkerride.com # 渝ICP备2022011487号-2
 thispx.com # 粤ICP备2021020067号-2
 thmnet.com # 粤ICP备10240765号-2
+threep.top # 粤ICP备2021139944号-2
 tianlailive.com
 tianlala.com
+tianruo.xyz # 鲁ICP备2026015069号-1
 tietuku.com
 tiexue.net
 timbrd.com # 苏ICP备20004163号-1
 timedoo.com
-tingyun.com
 titanar.com
 tjjt360.com
 tmcdn.net
@@ -1662,17 +2117,19 @@ tobosu.com
 tom.com
 tongdun.net
 tongkask.com # 苏ICP备2021040813号-1
-topthink.com
+tool56.com # tool56.com
 touqikan.com
 touzid.com
 trjcn.com
 trunktech.com
 trustexporter.com
 trustutn.org
+tshell.online # 皖ICP备2024050803号-1
 ttshitu.com # 苏ICP备2024114441号-1
 tuicool.com
 tuiwen.net
 tujia.com
+tumukaoyan.com # 湘ICP备2022001596号-1
 tutuapp.com
 tuwan.com
 tuwanjun.com
@@ -1680,7 +2137,9 @@ tvmao.com
 tvzhe.com
 u.tools
 ucbug.com
+ugediao.com # 苏ICP备2024106004号-1
 uggame.com
+ulife.group # 闽ICP备17012540号-4
 uoko.com
 urselect.com
 useso.com
@@ -1697,6 +2156,7 @@ vic18.com
 videojj.com
 vobao.com
 vpgame.com
+vpsjyz.com # 豫ICP备2022010808号-1
 vpsvs.com # 沪ICP备2022013949号-4 VPS测评网
 wangyangyang.vip
 wannianli8.com
@@ -1731,6 +2191,7 @@ womai.com
 wondercv.com # 超级简历
 wonnder.com
 wooyun.org
+wowgf.com # 冀ICP备20012219号-5
 woyaogexing.com
 woyoo.com
 wqiis.com
@@ -1742,6 +2203,7 @@ wuuxiang.com
 wuximediaglobal.com
 wxdw.top # 厦门开创多维软件技术有限公司 闽ICP备14020248号-3
 wywyx.com
+x-gpu.com # 浙ICP备2021032066号-6
 xafc.com
 xbiao.com
 xboxfan.com # 京ICP备17065382号-2
@@ -1749,16 +2211,21 @@ xdqtech.com # 上邻 | 新渡桥科技 浙ICP备2020031247号-1
 xdtool.com # 闽ICP备2024056202号-4
 xdwan.com
 xfdown.com
+xiankabao.com # 鲁ICP备2021037636号-1
 xiaobaixitong.com
-xiaoe-tech.com
+xiaochuanyun.com # 湘ICP备2023039366号-1
 xiaogouh5.com
 xiaoka.tv
 xiaokaxiu.com
+xiaolianhb.com # 鄂ICP备18020920号-1
+xiaomaicn.com # 陕ICP备2020012881号-2
 xiaomingtaiji.com
+xiaoting.com # 粤ICP备20052329号-4
 xiaoxiongxitong.com
 xiaoyuxitong.com
 xiayx.com
 xiazaiba.com
+xiberia.net # 粤ICP备19050220号-2
 xingjiesj.com
 xinrenxinshi.com
 xingtan001.com
@@ -1769,6 +2236,7 @@ xiucai.com
 xiziwang.net
 xmhouse.com
 xnpic.com
+xopenbeta.com # 冀ICP备19032442号-2
 xpgod.com
 xsa239.com
 xuanchuanyi.com
@@ -1776,14 +2244,14 @@ xue51.com
 xuekanba.com
 xuexicha.com
 xundupdf.com
-xywy.com
+xxrsm.com # 粤ICP备19156321号-2
 xzking.com
 yahui.cc
 yaolan.com
 yaoyl.com
 yaozh.com
-yeepay.com
 yh31.com
+yibanbianji.com # 鄂ICP备18027658号-3
 yigao.com
 yigoonet.com
 yihedoors.com
@@ -1797,19 +2265,19 @@ yiqifa.com
 yiqifa.org
 yitaifang.com
 yiwan.com
+yixc.com # 粤ICP备09209952号-50
 yixi.tv
 yizhibo.com
 yjbys.com
 ynhr.com
+ynsj001.com # 粤ICP备2020133131号-1
 yocajr.com
 youboy.com
 youke.co
-youlian.fun
 youshang.com
 youxiake.com
 youxihezi.net
 youxila.com
-youxiniao.com
 youxigt.com
 youzhiyouxing.com # 琼ICP备2021003686号-2
 youzu.com
@@ -1820,7 +2288,6 @@ yslyhr.com
 ysten.com
 yuanzhiyijiantong.com
 yunba.io
-yundun.com
 yunkanpan.com # 京ICP备15036006号-3
 yunqishi.net
 yunshipei.com
@@ -1830,11 +2297,12 @@ yuzua.com
 yxbao.com
 yyshub.top # 浙ICP备2023017032号-2
 yytcdn.com
+yzcsoft.com # 浙ICP备2021020433号-2
 z-tek.com # 粤ICP备2023022083号-1
 z28j.com # 鄂ICP备20002930号-1
+z6e.com # 冀ICP备2022020413号-2
 zampda.net
 zampdsp.com
-zastatic.com
 zctnet.top # 浙ICP备2021027347号-1
 zczj.com
 zdfans.com
@@ -1847,20 +2315,30 @@ zhanzhang.net
 zhaodanji.com
 zhaokao.net
 zhcw.com
-zhenai.com
+zhi10.com # 沪ICP备14022737号-3
 zhidx.com
 zhifang.com
 zhiziyun.com
+zhongancloud.com # 京ICP备16011828号-18
 zhuangjiba.com
 zhuanyewanjia.com
 zhuayoukong.com
 zixiaomao.com
 zixuntop.com
+zjjslawyer.com # 浙ICP备2022035077号-1
+zjxhedu.com # 浙ICP备10024215号-5
+zllinks.com # 苏ICP备2022000672号-1
 zmengzhu.com
+znnu.com # 粤ICP备2024296504号-3
+znztv.com # 苏ICP备18050492号-4
 zpb365.com
 zuhaowan.com
 zysou.com # 苏ICP备2024112174号-1
+zyyct.com # 蜀ICP备2024114257号-1
+zzclass.com # 琼ICP备2021006312号-1
 zztfly.com
+zzzcaculator.top # 浙ICP备2026054969号-1
+zzzmap.com # 鄂ICP备2021021921号-9
 
 # 布丁猫(岩池科技)
 bdcat.top # 黑ICP备2022002729号-2
@@ -1877,11 +2355,18 @@ gzyowin.com
 # 北京鸿合智能系统股份有限公司
 hitevision-solutions.com
 
+# 杭州实科金人科技有限公司/杭州钱塘区人才就业服务网
+hrsecn.com
+
 # 捷顺科技
 jslife.net
 
 # 建始网 鄂ICP备05004864号-1
 jsw118.com
+
+# 深圳新度博望科技有限公司 粤ICP备19030343号
+juwinmedia.com
+xdplt.com
 
 # 浙江御鹿电子科技有限公司 麦瑞克健身设备 & 超燃脂APP 浙ICP备2021003090号-2
 merach.com
@@ -1912,11 +2397,14 @@ taichuan.net
 # 纬横数据 鲁ICP备17051601号-1
 vhengdata.com
 
+# 上海肯耐珂萨人力资源科技股份有限公司
+vxhcm.com
+
 # 万集科技 京ICP备18036282号-2
 wanji.net.cn
 
 # 杭州烨彬科技有限公司 浙ICP备2024084590号
 yebinnet.com
 
-# 杭州实科金人科技有限公司/杭州钱塘区人才就业服务网
-hrsecn.com
+# 鄂ICP备2026043108号-1
+sjfls6.com

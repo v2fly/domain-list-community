@@ -1,4 +1,4 @@
-# DONOT include:category-bank-cn
+# DO NOT include:category-bank-cn
 include:category-bank-ir
 include:category-bank-jp
 include:category-bank-mm
@@ -11,12 +11,18 @@ include:ibkr
 include:ifast
 include:itiger
 include:longbridge
+include:mastercard
 include:n26
+include:paypal
 include:schwab
+include:softbank
 include:standardchartered
 include:stripe
+include:visa
 include:wise
 
+app-pay.jp
+firstrade.com
 fxcorporate.com
 jivara.global
 mql5.com

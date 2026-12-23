@@ -3,7 +3,6 @@
 include:category-games-cn
 
 include:aamgame
-include:acfun
 include:bilibili @-!cn
 include:ciweimao
 include:dedao
@@ -29,7 +28,6 @@ include:shuqi
 include:taihe
 include:taomee
 include:tencent-tme
-include:u17
 include:xiaoheihe
 include:xiaoyuzhou
 include:youku @-!cn
@@ -61,6 +59,8 @@ include:wasu
 172mix.com
 # 17K小说
 17k.com
+# 西影网
+1958xy.com
 # https://github.com/supzhang/epg
 51zmt.top
 # 六间房
@@ -88,6 +88,8 @@ bsbsb.top
 ccw.site
 # CdkeyNoGap
 cdkeynogap.com
+# 航拍网
+chinahpsy.com
 # 彩视
 colorv.com
 # 酷音铃声
@@ -110,6 +112,10 @@ faloo.com
 # 蜂鸟网
 fengniao.com
 img-space.com
+# 游戏狗
+gamedog.cn
+# 高手游
+gaoshouyou.com
 # 三国杀打小抄官网
 goka.top
 # 海读文学
@@ -126,6 +132,9 @@ huajiao.com
 # 映客直播
 inke.cn
 ikstatic.cn
+# 图虫网
+ituchong.com
+tuchong.com
 # 晋江文学城
 jjwxc.net
 # 酷匠网
@@ -156,6 +165,8 @@ mtime.com
 pearvideo.com
 # 皮皮网
 pipi.cn
+# 腾飞网
+qqtf.com
 # 人人视频
 rrmj.plus
 rrsp.app
@@ -163,6 +174,8 @@ rrsp.com.cn
 qwapp.top
 qwdjapp.com
 yichengwlkj.com
+# 声动活泼
+shengfm.cn
 # SF轻小说二次元
 sfacg.com
 # 书海小说
@@ -180,10 +193,16 @@ xczim.com
 xinlishumeng.com
 # 祥云游社
 xyys.com
+# 星座屋
+xzw.com
 # 百合会
 yamibo.com
 # 易有料
 yiyouliao.com
+# 游戏宝
+youxibao.com
+# 游戏鸟手游网
+youxiniao.com
 # 游迅网
 yxdown.com
 # 战旗直播
@@ -225,6 +244,8 @@ gamewower.com
 gcores.com
 ## IGN中国
 ign.com.cn
+## 聚侠网
+juxia.com
 ## 手游那点事
 nadianshi.com
 ## 游戏日报

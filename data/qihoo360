@@ -3,7 +3,6 @@ include:starworld
 # TLDs
 anquan
 shouji
-xihuan
 yun
 
 360.cn
@@ -12,6 +11,7 @@ yun
 360-jr.com
 360chou.com
 360daikuan.com
+360dlcdn.com
 360huzhubao.com
 360jie.com
 360jinrong.net
@@ -21,6 +21,7 @@ yun
 360panyun.cn
 360qhcdn.com
 360safe.com
+360scdn.com
 360shouji.com
 360so.com
 360sou.cn
@@ -36,6 +37,7 @@ yun
 anquanke.com
 appjiagu.com
 baomitu.com
+dhrest.com
 dhsvc.cn
 haoso.com
 haosou.com
@@ -72,9 +74,14 @@ urlqh.cn
 wukongsafe.cn
 xiaoluyouxuan.com
 xiaoluzhidian.com
-xjietiao.com
 youhua.com
 yunpan.cn
+
+# 奇富科技（360数科）
+360shuke.com
+qifu.com
+qifu.tech
+xjietiao.com
 
 # 北方矢量
 beifangsl.cn

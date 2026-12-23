@@ -9,8 +9,10 @@ include:github-copilot
 include:google-deepmind
 include:groq
 include:huggingface
+include:jetbrains-ai
 include:liveperson
 include:manus
+include:meta-ai
 include:openai
 include:perplexity
 include:poe
@@ -32,20 +34,61 @@ copilot.cloud.microsoft
 copilot.com
 copilot.microsoft.com
 
+# DeepWiki
+deepwiki.com
+deepwiki.org
+
 # Jasper
 clipdrop.co
 jasper.ai
 
+# Jev
+typesafe.ai
+
+# Kimi/Moonshot
+kimi.ai
+moonshot.ai
+
+# Qwen
+qwen.ai
+qwen.com
+qwenlm.ai
+
+# Tabbit
+tabbit.ai
+
+# Kling
+kling.ai
+
+# Lovable
+lovable.app
+lovable.dev
+lovableproject.com
+
+# Suno
+suno.ai
+suno.com
+
+# v0 (Vercel)
+v0.app
+v0.dev
+
 agentclientprotocol.com
 anythingllm.com
 arena.ai
+artificialanalysis.ai
+bolt.new
 chutes.ai
 clawhub.ai
+cline.bot
+commandcode.ai
+context7.com
 crewai.com
 devin.ai
 diabrowser.com
 diabrowser.engineering
 dify.ai
+dreamgen.com
 duck.ai
 gateway.ai.cloudflare.com
 h2o.ai
@@ -53,19 +96,26 @@ kiro.dev
 langchain.com
 lmstudio.ai
 lovart.ai
-meta.ai
+magnific.com
 midjourney.com
 minimax.io
 mistral.ai
 mozilla.ai
+notegpt.io
+nousresearch.com
+novelai.net
 ollama.com
 openart.ai
 openclaw.ai
+opencode.ai
 openrouter.ai
 openspec.dev
 plannotator.ai
 qoder.com
 sider.ai
 spicywriter.com
+syntx.ai
+talkai.info
 tapnow.ai
 tripo3d.ai
+undetectable.ai

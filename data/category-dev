@@ -20,36 +20,39 @@ include:flatpak
 include:flutter
 include:fontawesome
 include:framer
+include:freebuff
 include:gemfury
 include:gitbook
 include:github
 include:github1s
 include:gitlab
 include:golang
+include:grafanalabs
 include:hashicorp
 include:haskell
 include:homebrew
 include:intel-dev
 include:java
 include:jetbrains
-include:jetbrains-ai
 include:jfrog
 include:kubernetes
 include:microsoft-dev
 include:mongodb
 include:nginx
+include:nixos
 include:openwrt
 include:perl
 include:polymer
 include:python
 include:qt
 include:readthedocs
+include:redhat
 include:redis
 include:ruby
 include:rust
-include:redhat
 include:scala
 include:sentry
+include:sourceforge
 include:sourcehut
 include:stackexchange
 include:strikingly
@@ -58,6 +61,9 @@ include:thelinuxfoundation
 include:tilda
 include:unity
 include:v8
+include:vercel
+include:webflow
+include:wix
 include:wordpress
 
 adventofcode.com
@@ -65,9 +71,9 @@ almalinux.org
 alpinelinux.org
 apache.org
 artixlinux.org
-atom.io
 badgen.net
 bitvise.com
+bmonkeys.net
 bugsnag.com
 busybox.net
 centos.org
@@ -124,7 +130,6 @@ neovim.io
 netfilter.org
 newpipe.net
 nftables.org
-nixos.org
 nodesource.com
 notepad-plus-plus.org
 openresty.org
@@ -140,16 +145,19 @@ php.net
 piwheels.org
 plasma-mobile.org
 postgresql.org
+postman.com
 putty.org
 r-project.org
 raspberrypi.org
 raspbian.org
 regex101.com
 remirepo.net
+replit.com
 rockylinux.org
 rpmfusion.org
 scientificlinux.org
 scoop.sh
+shadcn.com
 shellcheck.net
 shields.io
 sqlite.org
@@ -158,13 +166,13 @@ system76.com
 tampermonkey.net
 termius.com
 topcoder.com
+tortoisegit.org
 unpkg.com
 videojs.com
 videolan.org
 vim.org
 wapm.io
 wasmer.io
-webflow.com
 weblate.org
 wireshark.org
 x.org
@@ -175,8 +183,19 @@ ziglang.org
 zsh.org
 
 # WordPress plugins
+boldgrid.com
+cloudwp.dev
 crocoblock.com
 elegantthemes.com
 hivepress.io
 motopress.com
 wpmailsmtp.com
+
+# TemplateMonster
+templatemonster.com
+tmimgcdn.com
+
+# Safety CLI Cybersecurity Inc.
+getsafety.com
+pyup.io
+safetycli.com

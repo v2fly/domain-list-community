@@ -20,8 +20,7 @@ tapnow.top
 # 通义千问
 qianwen.aliyun.com
 qianwen.com
-qwen.ai
-qwenlm.ai
+qianwenai.com
 tongyi.aliyun.com
 tongyi.com
 
@@ -35,14 +34,18 @@ happyhorse.cn
 happyshrimp.cn
 sleeplesshorizon.cn
 
-# 文心一言
-yiyan.baidu.com
+# 百度文心助手
+wenxin.baidu.com
 
 # DuMate
 dumate.cn
 
 # 秒哒
+appmiaoda.com
 miaoda.cn
+
+# 法行宝
+faxingbao.com
 
 # MCP World
 mcpworld.com
@@ -59,7 +62,6 @@ zhipucn.com
 
 # 月之暗面
 kimi.com
-moonshot.ai
 moonshot.cn
 
 # 讯飞星火
@@ -70,10 +72,18 @@ hailuoai.com
 minimaxi.com
 xingyeai.com
 
-# WorkBuddy 腾讯云代码助手
+# Chatterfly
+chatterfly.cn
+chatterfly.tencent.com
+chatterflycdn.com
+# WorkBuddy
 codebuddy.cn
+workbuddy.cn
+workbuddy.host
 # 腾讯混元
 hunyuan.tencent.com
+# Marvis
+marvis.qq.com
 # 元宝
 yuanbao.tencent.com
 # 腾讯元器
@@ -81,6 +91,7 @@ yuanqi.tencent.com
 
 # 百川智能
 baichuan-ai.com
+nia-teams.com
 
 # 夸克 CueMe
 cueme.cn
@@ -94,13 +105,13 @@ full:ai.zhaomi.cn
 # 妙言AI 冀ICP备20012219号-3
 miaoyanai.com
 
-# 法行宝 (百度)
-faxingbao.com
-
 # 可灵AI（快手）
 kechuangai.com
 kling-ai.com
 klingai.com
+
+# 页问（美团）
+tabbit.com
 
 # 上海秘塔网络科技
 meta.law
@@ -111,6 +122,15 @@ xiezuocat.com
 aispeech.com
 dui.ai
 duiopen.com
+
+# 商汤智能科技
+senseaudio.cn
+senseavatar.com
+sensecore.cn
+sensefoundry.cn
+sensenova.cn
+sensetime.com
+xiaohuanxiong.com
 
 # ClawHub 中国官方镜像站 (bytedance)
 clawhub-mirror.com
@@ -129,3 +149,25 @@ linka2a.net
 
 # 鸭嘴兽AI (跨境电商 AI 助手) 粤ICP备2026075154号-1
 yzsgo.com
+
+# 瞬境AI
+shunjing.xin
+
+# # 咔咔猩 (AI 短剧剧本平台)
+kakaxing.com
+
+# Favonis
+favonis.cloud
+favonis.com
+favonis.space
+
+# 实在智能
+ai-indeed.com
+
+# 阶跃星辰
+stepfun.com
+
+# 云知声
+hivoice.cn
+unisound.com
+yunzhisheng.cn

@@ -1,4 +1,5 @@
 # Forums & Social network
+include:2ch
 include:4chan
 include:5ch
 include:6park
@@ -6,6 +7,7 @@ include:ck101
 include:dcard
 include:dslreports
 include:dzen
+include:fanfiction
 include:habr
 include:hkgolden
 include:lihkg
@@ -34,6 +36,9 @@ hydrogenaud.io
 mewe.com
 parler.com
 pincong.rocks
+questionablequesting.com
 safechat.com
 sis001.com
+spacebattles.com
+v2ex.co
 v2ex.com

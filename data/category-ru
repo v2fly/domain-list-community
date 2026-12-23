@@ -3,7 +3,7 @@ ru.com
 ru.net
 
 # - There is `[domain:]ru` in this list (from tld-ru), which matches all `*.ru` domains
-# - Redundant subdomains (full/domain type without attr) will be trimed by main.go
+# - Redundant subdomains (full/domain type without attr) will be trimmed by main.go
 #   In this list, `*.ru` domains without attr are redundant for the program and will not contribute to `geosite:category-ru`
 # - You can still add `*.ru` domains here if you want
 
@@ -23,10 +23,12 @@ include:category-travel-ru
 
 # Russian companies
 include:beget
+include:bitrix
 include:carrotquest
 include:cdek
 include:comssone
 include:drweb
+include:dsn-host
 include:envybox
 include:genotek-ru
 include:gismeteo
@@ -44,9 +46,11 @@ include:netcraze
 include:nic-ru
 include:positive-technologies
 include:regru
+include:sber
 include:selectel
 include:servicepipe
 include:skyeng
+include:smena
 include:tilda
 include:timeweb
 include:ucoz
@@ -58,21 +62,21 @@ include:category-bank-ru
 ## Credit History Bureaus
 credistory.ru
 nbki.ru
-## Currency and stock exchanges
-moex.com   # Moscow Stock Exchange
-spvb.ru    # Saint-Petersburg Stock Exchange
 ## Card & Document delivery
 efin.ru
 ## Financial marketplace
 banki.ru
 finuslugi.ru
+## Insurance companies
+amt-insurance.com
+lexgarant.com
+renins.com
+renins.ru
 ## Investment
 sistema-capital.com
 ## Mir payment system
 mironline.ru
 mirpayonline.ru
-## National Payment Card System
-nspk.ru
 ## Tipping service
 netmonet.co
 tips.tips
@@ -82,31 +86,62 @@ include:megafon
 include:mts-ru
 include:rostelecom
 include:t2-ru
+include:transtelecom
 adygtelecom.com    # Adygea Telephone Company, regional operator
-beeline.ru
-dom.ru
+beeline.ru         # Beeline
+cnt.ru             # Central Telegraph
+dom.ru             # DOM.RU
+goodline.info      # Goodline
+goodline.ru        # Goodline
+is74.ru            # Intersvyaz
+letai.ru           # Tattelecom
+lovit.ru           # Lovit
+miranda-media.ru   # Mirinda
+novotelecom.ru     # Novotelecom
+podryad.tv         # Podryad
+redcom.ru          # Redcom
+redcom.net         # Redcom
+sknt.ru            # SkyNet
+skynet.ru          # SkyNet
+tattelecom.ru      # Tattelecom
+vladlink.ru        # Vladlink
 mcc250.pub.3gppnetwork.org # Mobile IMS
 
 # Other services
+1440.space         # Russian aerospace company
 3ebra.net          # Zebra Net Bureau, web development agency
 apptrackpets.com   # Pet GPS tracker service (Yandex Cloud, reg.ru)
+chat2desk.com      # Omnichannel communications platform and chat center
 flomni.com         # Omnichannel communications platform
 foto-planeta.com   # Photo encyclopedia of settlements
 gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
+hostland.ru        # Russian hosting provider
+imob.is            # Fromni URL shortener
 litres.ru          # E-book and audiobook service
+megabitus.com      # Russian internet connection quality measurement service
 meteoinfo.ru       # Hydrometeorological Center of Russia
 ngenix.net         # NGENIX is a Russian provider of acceleration and security services for public web resources
 nplus1.ru          # N+1, popular science magazine
 ognihome.com       # OGNI HOME resident portal
+otzovik.com        # Russian review website
 pochta.ru          # Russian post
 ponyexpress.ru     # Courier delivery service
 qms.ru             # Russian internet speed testing service
 randomgodbot.com   # Telegram randomizer bot
-srv-hub.org        # Website buider
+robohall.tech      # Robohall, creative engineering and robotics studio (Moscow, Russia)
+srv-hub.org        # Website builder
 t1.cloud           # Russian cloud storage provider
 taxsee.com         # Taxi for business (self-employed drivers)
+tiwi.pro           # Service for beauty professionals
+vigo.tech          # Vigo, network and content delivery quality monitoring
 vimu.tv            # Vimu Media Player
 yourgood.app       # CRM for small business
+zapishu.me         # Online booking and CRM service for private specialists
+
+# edna (Russian CPaaS/messaging vendor)
+edna.id
+edna.io
+edna.ru
 
 ## eXpress corporate messenger
 corp.express
@@ -123,3 +158,5 @@ adriver.ru @ads
 flocktory.com @ads
 roistat.com @ads
 targetads.io @ads
+terratraf.com @ads
+terratraf.io @ads

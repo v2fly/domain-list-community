@@ -31,13 +31,13 @@ include:deviantart
 include:discoveryplus
 include:disney
 include:dlsite
+include:fanfiction
 include:ficbook
 include:formula1
 include:gimy
 include:goodreads
 include:hamivideo
 include:hbo
-include:hulu
 include:imdb
 include:itunes
 include:iyf
@@ -67,6 +67,7 @@ include:radiko
 include:roku
 include:showtimeanytime
 include:sling
+include:sonemic
 include:sonypictures
 include:soundcloud
 include:spotify
