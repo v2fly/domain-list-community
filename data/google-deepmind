@@ -9,11 +9,14 @@ proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
 
 # Google AI Studio
+ai.dev
 full:ai.google.dev
 full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
 full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:alkalimakersuiteapplets.pa.clients.google.com
+full:alkalimakersuiteapplets.pa.clients6.google.com
 full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 generativeai.google
