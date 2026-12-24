@@ -171,6 +171,25 @@ func TestResolveSelectiveInclusion(t *testing.T) {
 	assertList(t, processor, "BANNED", []string{"domain:example.org:@ads", "domain:sub.example.com", "full:mail.example.com"})
 }
 
+func TestSunoInclusions(t *testing.T) {
+	p := &Processor{parsedListByName: make(map[string]*ParsedList)}
+	if err := p.loadData("SUNO", filepath.Join("data", "suno")); err != nil {
+		t.Fatal(err)
+	}
+	assertPlains(t, "SUNO", p.parsedListByName["SUNO"].Entries, []string{"domain:suno.ai", "domain:suno.com"})
+	for _, name := range []string{"category-ai-!cn", "category-companies", "category-entertainment"} {
+		key := strings.ToUpper(name)
+		if err := p.loadData(key, filepath.Join("data", name)); err != nil {
+			t.Fatal(err)
+		}
+		if !slices.ContainsFunc(p.parsedListByName[key].Inclusions, func(inc *Inclusion) bool {
+			return inc.Source == "SUNO" && len(inc.MustAttrs) == 0 && len(inc.BanAttrs) == 0
+		}) {
+			t.Errorf("%s is missing include:suno", name)
+		}
+	}
+}
+
 func TestResolveCircularInclusion(t *testing.T) {
 	dataPath := t.TempDir()
 	files := map[string]string{
