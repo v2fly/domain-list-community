@@ -2,36 +2,44 @@
 deepmind.com
 deepmind.google
 
-# Google Generative Language API
-geller-pa.googleapis.com
-generativelanguage.googleapis.com
-proactivebackend-pa.googleapis.com
-robinfrontend-pa.googleapis.com
+# Gemma
+gemma.ai
 
 # Google AI Studio
-full:ai.google.dev
+ai.dev
+ai.google.dev
+ai.studio
+aistudio.google.com
+generativeai.google
+makersuite.google.com
 full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
 full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:alkalimakersuiteapplets.pa.clients.google.com
+full:alkalimakersuiteapplets.pa.clients6.google.com
 full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
-generativeai.google
-makersuite.google.com
 
-ai.studio
-aistudio.google.com
+# Gemini web & mobile apps (ex-Bard)
 bard.google.com
 gemini.google
 gemini.google.com
 gemini.gstatic.com
+full:geller-pa.googleapis.com
 full:geminiweb-pa.clients.google.com
 full:geminiweb-pa.clients6.google.com
+full:generativelanguage.googleapis.com
+full:proactivebackend-pa.googleapis.com
+full:robinfrontend-pa.googleapis.com
 
 # Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
 full:appsgenaiserver-pa.clients.google.com
 full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
+
+# Google Search AI Mode
+g.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -39,49 +47,43 @@ full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:daily-cloudcode-pa.googleapis.com
 
-# NotebookLM
-full:notebooklm-pa.googleapis.com
-full:notebooklm.googleapis.com
-labstailwind.pa.googleapis.com
-notebook.google
-notebook.google.com
-notebooklm.google
-notebooklm.google.com
+# Gemini in Android Studio
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
+full:aicode.googleapis.com
+full:aida.googleapis.com
+
+# Antigravity
+antigravity-unleash.goog
+antigravity.google
+antigravity.google.com
+full:antigravity-pa.googleapis.com
+full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 
 # Jules
 jules.google
 jules.google.com
 
-# Google AI Labs
-labs.google
-labs.google.com
+# NotebookLM
+notebook.google
+notebook.google.com
+notebooklm.google
+notebooklm.google.com
+full:labstailwind.pa.googleapis.com
+full:notebooklm-pa.googleapis.com
+full:notebooklm.googleapis.com
+
+# Google Labs & Flow
 flow.google
 flow.google.com
-aisandbox-pa.googleapis.com
-
-# Android Studio Gemini Code Assist
-full:aicode.clients.google.com
-full:aicode.clients6.google.com
-aicode.googleapis.com
-aida.googleapis.com
+labs.google
+labs.google.com
+full:aisandbox-pa.googleapis.com
 
 # Opal
 opal.google
 opal.google.com
 
-# Antigravity
-full:antigravity-pa.googleapis.com
-full:antigravity.googleapis.com
-full:antigravity.static.usercontent.goog
-antigravity.google
-antigravity.google.com
-antigravity-unleash.goog
-
 # Stitch
 stitch.withgoogle.com
-
-# Gemma
-gemma.ai
-
-# Google Search AI Mode
-g.ai
