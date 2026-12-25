@@ -1,0 +1,106 @@
+# CAPTCHA services provided to third-party websites
+# Shared hosts which are also required by reCAPTCHA are not listed here
+
+include:geetest
+include:hcaptcha
+include:vaptcha
+
+# Alibaba Cloud
+captcha-open-southeast.aliyuncs.com
+captcha-open.aliyuncs.com
+
+# ALTCHA
+altcha.org
+
+# Arkose Labs (FunCaptcha)
+arkoselabs.com
+funcaptcha.com
+
+# AWS WAF
+awswaf.com
+
+# Captcha.eu
+captcha.at
+captcha.eu
+
+# CaptchaFox
+captchafox.com
+
+# captchas.net
+captchas.net
+
+# Capy
+capy.me
+
+# Cloudflare Turnstile
+challenges.cloudflare-cn.com @cn
+challenges.cloudflare.com
+
+# CyberSiARA
+cybersiara.com
+mycybersiara.com
+
+# DataDome
+captcha-delivery.com
+
+# Dingxiang
+dingxiang-inc.com
+
+# EU CAPTCHA (Myra Security)
+eu-captcha.eu
+
+# Friendly Captcha
+frcapi.com
+friendlycaptcha.com
+friendlycaptcha.eu
+
+# Google reCAPTCHA
+recaptcha-cn.net @cn
+recaptcha.google.com
+recaptcha.net @cn
+recaptchaenterprise.googleapis.com
+
+# HUMAN (PerimeterX)
+full:captcha.px-cdn.net
+full:captcha.px-cloud.net
+
+# Lemin
+leminnow.com
+
+# Luosimao
+full:captcha.luosimao.com
+
+# MTCaptcha
+mtcaptcha.com
+
+# NetEase Yidun
+dun.163.com
+dun.163yun.com
+full:cstaticdun.126.net
+full:necaptcha.nosdn.127.net
+
+# NuCaptcha
+nucaptcha.com
+
+# Private Captcha
+privatecaptcha.com
+
+# Prosopo Procaptcha
+prosopo.io
+
+# Shumei
+fengkongcloud.cn
+fengkongcloud.com
+
+# Tencent
+captcha.gtimg.com
+captcha.qcloud.com
+captcha.qq.com
+tycaptcha.com
+
+# TrustCaptcha
+trustcaptcha.com
+trustcomponent.com
+
+# Yunpian
+full:captcha.yunpian.com
