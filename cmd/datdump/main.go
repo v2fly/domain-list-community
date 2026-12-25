@@ -14,8 +14,9 @@ import (
 )
 
 var (
-	inputData   = flag.String("inputdata", "dlc.dat", "Name of the geosite dat file")
+	inputData   = flag.String("inputdata", "dlc.dat", "Path to the dat file")
 	outputDir   = flag.String("outputdir", "./", "Directory to place all generated files")
+	outputName  = flag.String("outputname", "", "Name of the generated YAML file that includes all lists")
 	exportLists = flag.String("exportlists", "", "Lists to be exported, separated by ',' (empty for _all_)")
 )
 
@@ -146,7 +147,11 @@ func run() error {
 	failedCount := 0
 	for _, eplistname := range exportListSlice {
 		if strings.EqualFold(eplistname, "_all_") {
-			if err := exportAll(filepath.Base(*inputData)+"_plain.yml", geoSites); err != nil {
+			filename := *outputName
+			if filename == "" {
+				filename = filepath.Base(*inputData) + "_plain.yml"
+			}
+			if err := exportAll(filename, geoSites); err != nil {
 				fmt.Printf("[Error] failed to exportAll: %v\n", err)
 				failedCount++
 				continue
