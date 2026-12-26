@@ -327,6 +327,7 @@ nelreports.net @ads @telemetry
 dcg.microsoft.com @cn #2105
 dl.delivery.mp.microsoft.com @cn
 download.windowsupdate.com @cn
+fd.api.iris.microsoft.com @cn
 # The rules below are from https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf
 # sed -n -e '/\.microsoft\.com/p' -e '/\.office\.net/p' -e '/\.windowssearch\.com/p' -e '/\.windowsupdate\.com/p' ./accelerated-domains.china.conf
 # Revision: 8041ef38432a4ae92a769fbb280165b9d76d5ab0

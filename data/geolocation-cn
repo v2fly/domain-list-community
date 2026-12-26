@@ -1000,6 +1000,9 @@ ewdcloud.com
 ## 北京天润基业科技发展股份有限公司
 webterren.com
 
+# Microsoft Windows Spotlight（Windows聚焦锁屏壁纸API，国内需直连，不直连无法更新Windows聚焦锁屏壁纸）
+full:fd.api.iris.microsoft.com
+
 # State Owned Companies
 include:chinapost
 include:petrochina
