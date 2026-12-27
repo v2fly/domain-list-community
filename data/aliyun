@@ -42,6 +42,10 @@ kunlunwe.com
 mxhichina.com
 myalicdn.com
 
+# DashScope / Alibaba Cloud Model Studio (Bailian) API
+dashscope.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
+
 #869 #882 aliyuncs.com
 ap-southeast-1.aliyuncs.com @!cn
 cn-beijing.aliyuncs.com
