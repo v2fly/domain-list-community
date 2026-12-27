@@ -21,6 +21,7 @@ tapnow.top
 qianwen.aliyun.com
 qianwen.com
 qianwenai.com
+qianwenaiapi.com
 tongyi.aliyun.com
 tongyi.com
 
@@ -69,6 +70,7 @@ xinghuo.xfyun.cn
 
 # MiniMax
 hailuoai.com
+minimax.cn
 minimaxi.com
 xingyeai.com
 
@@ -171,3 +173,12 @@ stepfun.com
 hivoice.cn
 unisound.com
 yunzhisheng.cn
+
+# 魔搭 ModelScope（阿里）
+modelscope.cn
+
+# 硅基流动
+siliconflow.cn
+
+# 腾讯 TokenHub
+tencentmaas.com
