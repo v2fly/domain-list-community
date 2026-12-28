@@ -56,7 +56,6 @@ include:timeweb
 include:ucoz
 include:whoosh
 include:yandex
-include:liveinternet-ru
 
 # Bank & Finance & Insurance & Securities
 include:category-bank-ru
