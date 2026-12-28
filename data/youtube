@@ -4,12 +4,10 @@ youtube
 ggpht.cn @cn
 ggpht.com
 googlevideo.com
-wide-youtube.l.google.com
 withyoutube.com
 youtu.be
 youtube-3rd-party.com
 youtube-nocookie.com
-youtube-ui.l.google.com
 youtube.ae
 youtube.al
 youtube.am
@@ -33,11 +31,16 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.jp
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -55,6 +58,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -68,6 +72,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -100,17 +105,19 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
 youtube.fr
 youtube.ge
-youtube.googleapis.com
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -121,6 +128,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -162,8 +170,8 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubeeducation.com
-youtubeembeddedplayer.googleapis.com
 youtubefanfest.com
 youtubegaming.com
 youtubego.co.id
@@ -172,12 +180,19 @@ youtubego.com
 youtubego.com.br
 youtubego.id
 youtubego.in
-youtubei.googleapis.com
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 yt.be
 ytimg.com
 
+full:jnn-pa.googleapis.com
+full:wide-youtube.l.google.com
+full:youtube-ui.l.google.com
+full:youtube.googleapis.com
+full:youtubeembeddedplayer.googleapis.com
+full:youtubei.googleapis.com
 full:yt3.googleusercontent.com
 
 # Ads/tracking
