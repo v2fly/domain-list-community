@@ -40,6 +40,7 @@ include:kontur
 # Not include:habr #3087
 # Not include:livejournal #3715
 include:mailru-group
+include:mediascope-ru
 include:mindbox
 include:myoffice-ru
 include:netcraze
@@ -55,8 +56,8 @@ include:tilda
 include:timeweb
 include:ucoz
 include:whoosh
+include:yadro
 include:yandex
-include:mediascope-ru
 
 # Bank & Finance & Insurance & Securities
 include:category-bank-ru
