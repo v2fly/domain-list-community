@@ -16,26 +16,19 @@ luckyorange.com
 mouseflow.com
 
 ## Internal telemetry
-include:acfun @telemetry
 include:adobe @telemetry
 include:akamai @telemetry
 include:alibaba @telemetry
-include:aliyun @telemetry
-include:amap @telemetry
 include:amplitude @telemetry
 include:avito @telemetry
 include:baidu @telemetry
 include:bytedance @telemetry
-include:cainiao @telemetry
 include:category-food-cn @telemetry
 include:cloudflare @telemetry
 include:cloudflare-cn @telemetry
 include:disney @telemetry
 include:duolingo @telemetry
-include:dzen @telemetry
-include:eleme @telemetry
 include:firebase @telemetry
-include:fqnovel @telemetry
 include:gog @telemetry
 include:hetzner @telemetry
 include:hoyoverse @telemetry
@@ -58,22 +51,14 @@ include:paypal @telemetry
 include:pikpak @telemetry
 include:rostelecom @telemetry
 include:sber @telemetry
-include:sberbank @telemetry
-include:shuqi @telemetry
 include:sina @telemetry
 include:tcl @telemetry
 include:tencent @telemetry
-include:tencent-dev @telemetry
-include:tencent-tme @telemetry
-include:umeng @telemetry
 include:unity @telemetry
-include:vk @telemetry
-include:volcengine @telemetry
 include:wildberries @telemetry
 include:wordpress @telemetry
 include:x5 @telemetry
 include:xhamster @telemetry
 include:xiaomi @telemetry
 include:yandex @telemetry
-include:youku @telemetry
 include:zhihu @telemetry
