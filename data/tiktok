@@ -40,4 +40,8 @@ full:roovza.launches.appsflyersdk.com @!cn
 full:roovza.skadsdk.appsflyersdk.com @!cn
 
 # Ads/tracking
-analytics.tiktok.com @!cn @ads
+ads-api.tiktok.com @!cn @ads
+ads-sg.tiktok.com @!cn @ads
+ads.tiktok.com @!cn @ads
+analytics-sg.tiktok.com @!cn @telemetry
+analytics.tiktok.com @!cn @telemetry
