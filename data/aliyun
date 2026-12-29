@@ -82,6 +82,10 @@ oss-us-east-1.aliyuncs.com @!cn
 oss-us-west-1.aliyuncs.com @!cn
 registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+cn-beijing.maas.aliyuncs.com
+dashscope.aliyuncs.com
+
 # Ads/tracking
 acjs.aliyun.com @ads
 adash-emas.cn-hangzhou.aliyuncs.com @ads @telemetry
