@@ -53,6 +53,7 @@ include:unity @telemetry
 include:vk @telemetry
 include:volcengine @telemetry
 include:wildberries @telemetry
+include:wordpress @telemetry
 include:x5 @telemetry
 include:xhamster @telemetry
 include:xiaomi @telemetry

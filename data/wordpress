@@ -8,3 +8,6 @@ wordpress.tv
 wp-themes.com
 wp.com
 wpvip.com
+
+full:stats.wordpress.com @telemetry
+full:stats.wp.com @telemetry
