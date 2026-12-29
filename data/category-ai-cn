@@ -21,6 +21,7 @@ tapnow.top
 qianwen.aliyun.com
 qianwen.com
 qianwenai.com
+qianwenaiapi.com
 tongyi.aliyun.com
 tongyi.com
 
@@ -33,6 +34,9 @@ aorizon.cn
 happyhorse.cn
 happyshrimp.cn
 sleeplesshorizon.cn
+
+# 魔搭 ModelScope
+modelscope.cn
 
 # 百度文心助手
 wenxin.baidu.com
@@ -69,6 +73,7 @@ xinghuo.xfyun.cn
 
 # MiniMax
 hailuoai.com
+minimax.cn
 minimaxi.com
 xingyeai.com
 
@@ -171,3 +176,6 @@ stepfun.com
 hivoice.cn
 unisound.com
 yunzhisheng.cn
+
+# 硅基流动
+siliconflow.cn
