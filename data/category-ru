@@ -1,11 +1,11 @@
-include:tld-ru
-ru.com
-ru.net
-
+# Domain zones
 # - There is `[domain:]ru` in this list (from tld-ru), which matches all `*.ru` domains
 # - Redundant subdomains (full/domain type without attr) will be trimmed by main.go
 #   In this list, `*.ru` domains without attr are redundant for the program and will not contribute to `geosite:category-ru`
 # - You can still add `*.ru` domains here if you want
+include:tld-ru
+ru.com
+ru.net
 
 # Subcategories
 include:category-ai-ru
@@ -33,11 +33,11 @@ include:envybox
 include:genotek-ru
 include:gismeteo
 include:group-ib
+# Not include:habr #3087
 include:headhunter
 include:ideco-ru
 include:kaspersky
 include:kontur
-# Not include:habr #3087
 # Not include:livejournal #3715
 include:mailru-group
 include:mediascope-ru
@@ -61,27 +61,21 @@ include:yandex
 
 # Bank & Finance & Insurance & Securities
 include:category-bank-ru
-## Credit History Bureaus
-credistory.ru
-nbki.ru
-## Card & Document delivery
-efin.ru
-## Financial marketplace
-banki.ru
-finuslugi.ru
-## Insurance companies
-amt-insurance.com
-lexgarant.com
-renins.com
-renins.ru
-## Investment
-sistema-capital.com
-## Mir payment system
-mironline.ru
-mirpayonline.ru
-## Tipping service
-netmonet.co
-tips.tips
+amt-insurance.com          # Insurance company
+banki.ru                   # Financial marketplace
+credistory.ru              # Credit history bureau
+efin.ru                    # Card & document delivery
+finuslugi.ru               # Financial marketplace
+gazfond-pn.ru              # Non-state pension fund GAZFOND pension savings
+lexgarant.com              # Insurance company
+mironline.ru               # Mir payment system
+mirpayonline.ru            # Mir payment system
+nbki.ru                    # Credit history bureau
+netmonet.co                # Tipping service
+renins.com                 # Insurance company
+renins.ru                  # Insurance company
+sistema-capital.com        # Investment
+tips.tips                  # Tipping service
 
 # Telecom operators
 include:megafon
@@ -89,81 +83,76 @@ include:mts-ru
 include:rostelecom
 include:t2-ru
 include:transtelecom
-adygtelecom.com    # Adygea Telephone Company, regional operator
-beeline.ru         # Beeline
-cnt.ru             # Central Telegraph
-dom.ru             # DOM.RU
-goodline.info      # Goodline
-goodline.ru        # Goodline
-is74.ru            # Intersvyaz
-letai.ru           # Tattelecom
-lovit.ru           # Lovit
-miranda-media.ru   # Mirinda
-novotelecom.ru     # Novotelecom
-podryad.tv         # Podryad
-redcom.ru          # Redcom
-redcom.net         # Redcom
-sknt.ru            # SkyNet
-skynet.ru          # SkyNet
-tattelecom.ru      # Tattelecom
-vladlink.ru        # Vladlink
+adygtelecom.com            # Adygea Telephone Company, regional operator
+beeline.ru                 # Beeline
+cnt.ru                     # Central Telegraph
+dom.ru                     # DOM.RU
+goodline.info              # Goodline
+goodline.ru                # Goodline
+is74.ru                    # Intersvyaz
+letai.ru                   # Tattelecom
+lovit.ru                   # Lovit
 mcc250.pub.3gppnetwork.org # Mobile IMS
+miranda-media.ru           # Miranda-Media
+novotelecom.ru             # Novotelecom
+podryad.tv                 # Podryad
+redcom.net                 # Redcom
+redcom.ru                  # Redcom
+sknt.ru                    # SkyNet
+skynet.ru                  # SkyNet
+tattelecom.ru              # Tattelecom
+vladlink.ru                # Vladlink
 
-# Other services
-1440.space         # Russian aerospace company
-3ebra.net          # Zebra Net Bureau, web development agency
-apptrackpets.com   # Pet GPS tracker service (Yandex Cloud, reg.ru)
-chat2desk.com      # Omnichannel communications platform and chat center
-flomni.com         # Omnichannel communications platform
-foto-planeta.com   # Photo encyclopedia of settlements
-gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
-hostland.ru        # Russian hosting provider
-imob.is            # Fromni URL shortener
-litres.ru          # E-book and audiobook service
-megabitus.com      # Russian internet connection quality measurement service
-meteoinfo.ru       # Hydrometeorological Center of Russia
-ngenix.net         # NGENIX is a Russian provider of acceleration and security services for public web resources
-nplus1.ru          # N+1, popular science magazine
-ognihome.com       # OGNI HOME resident portal
-otzovik.com        # Russian review website
-pochta.ru          # Russian post
-ponyexpress.ru     # Courier delivery service
-qms.ru             # Russian internet speed testing service
-randomgodbot.com   # Telegram randomizer bot
-robohall.tech      # Robohall, creative engineering and robotics studio (Moscow, Russia)
-srv-hub.org        # Website builder
-t1.cloud           # Russian cloud storage provider
-taxsee.com         # Taxi for business (self-employed drivers)
-tiwi.pro           # Service for beauty professionals
-vigo.tech          # Vigo, network and content delivery quality monitoring
-vimu.tv            # Vimu Media Player
-wavesend.ru        # Omnichannel marketing automation and customer communication platform
-yourgood.app       # CRM for small business
-zapishu.me         # Online booking and CRM service for private specialists
+# Hosting & CDN & Website builders
+hostland.ru                # Russian hosting provider
+ngenix.net                 # NGENIX, acceleration and security services for public web resources
+srv-hub.org                # Website builder
+t1.cloud                   # Russian cloud storage provider
 
-# Bonus Cake (Russian loyalty rewards aggregator)
-bonuscake.ru
-eventtrace.ru      # mirror
+# Messaging & CRM
+chat2desk.com              # Omnichannel communications platform and chat center
+corp.express               # eXpress corporate messenger
+edna.id                    # edna, CPaaS/messaging vendor
+edna.io                    # edna, CPaaS/messaging vendor
+edna.ru                    # edna, CPaaS/messaging vendor
+express.ms                 # eXpress corporate messenger
+flomni.com                 # Omnichannel communications platform
+imob.is                    # Fromni URL shortener
+public.express             # eXpress corporate messenger
+tiwi.pro                   # Service for beauty professionals
+wavesend.ru                # Omnichannel marketing automation and customer communication platform
+xlnk.ms                    # eXpress corporate messenger
+yourgood.app               # CRM for small business
+zapishu.me                 # Online booking and CRM service for private specialists
 
-# edna (Russian CPaaS/messaging vendor)
-edna.id
-edna.io
-edna.ru
-
-## eXpress corporate messenger
-corp.express
-express.ms
-public.express
-xlnk.ms
-
-## Russian 2FA/MFA provider
-mfa.center
-multifactor.ru
-
-## Ads and tracking
+# Ads and tracking
 adriver.ru @ads
 flocktory.com @ads
 roistat.com @ads
 targetads.io @ads
 terratraf.com @ads
 terratraf.io @ads
+
+# Other services
+1440.space                 # Russian aerospace company
+3ebra.net                  # Zebra Net Bureau, web development agency
+apptrackpets.com           # Pet GPS tracker service (Yandex Cloud, reg.ru)
+bonuscake.ru               # Bonus Cake, loyalty rewards aggregator
+eventtrace.ru              # Bonus Cake mirror
+foto-planeta.com           # Photo encyclopedia of settlements
+litres.ru                  # E-book and audiobook service
+megabitus.com              # Russian internet connection quality measurement service
+meteoinfo.ru               # Hydrometeorological Center of Russia
+mfa.center                 # Multifactor, 2FA/MFA provider
+multifactor.ru             # Multifactor, 2FA/MFA provider
+nplus1.ru                  # N+1, popular science magazine
+ognihome.com               # OGNI HOME resident portal
+otzovik.com                # Russian review website
+pochta.ru                  # Russian post
+ponyexpress.ru             # Courier delivery service
+qms.ru                     # Russian internet speed testing service
+randomgodbot.com           # Telegram randomizer bot
+robohall.tech              # Robohall, creative engineering and robotics studio (Moscow, Russia)
+taxsee.com                 # Taxi for business (self-employed drivers)
+vigo.tech                  # Vigo, network and content delivery quality monitoring
+vimu.tv                    # Vimu Media Player
