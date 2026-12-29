@@ -1,4 +1,21 @@
 # This file contains domains for software telemetry, error reporting and diagnostics.
+
+## Telemetry service providers
+include:growingio
+include:segment
+include:sentry
+
+51.la
+appsflyer.com
+appsflyersdk.com
+bugsnag.com
+flurry.com
+freshmarketer.com
+hotjar.com
+luckyorange.com
+mouseflow.com
+
+## Internal telemetry
 include:acfun @telemetry
 include:adobe @telemetry
 include:akamai @telemetry
@@ -60,6 +77,3 @@ include:xiaomi @telemetry
 include:yandex @telemetry
 include:youku @telemetry
 include:zhihu @telemetry
-
-51.la
-flurry.com
