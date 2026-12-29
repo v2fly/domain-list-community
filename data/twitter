@@ -10,7 +10,6 @@ twitpic.com
 twitter.biz
 twitter.com
 twitter.jp
-twitter.map.fastly.net
 twittercommunity.com
 twitterflightschool.com
 twitterinc.com
@@ -23,4 +22,7 @@ twvid.com
 vine.co
 x.com
 
+twitter.map.fastly.net
+
+full:ads-api.twitter.com @ads
 full:o30969.ingest.us.sentry.io @ads @telemetry
