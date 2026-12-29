@@ -7,7 +7,6 @@ include:aliyun @telemetry
 include:amap @telemetry
 include:amplitude @telemetry
 include:avito @telemetry
-include:azure @telemetry
 include:baidu @telemetry
 include:bytedance @telemetry
 include:cainiao @telemetry
@@ -20,8 +19,6 @@ include:dzen @telemetry
 include:eleme @telemetry
 include:firebase @telemetry
 include:fqnovel @telemetry
-include:github @telemetry
-include:github-copilot @telemetry
 include:gog @telemetry
 include:hetzner @telemetry
 include:hoyoverse @telemetry
@@ -33,11 +30,9 @@ include:kuaishou @telemetry
 include:mailru-group @telemetry
 include:meitu @telemetry
 include:microsoft @telemetry
-include:microsoft-dev @telemetry
 include:mihoyo-cn @telemetry
 include:mindbox @telemetry
 include:mozilla @telemetry
-include:msn @telemetry
 include:netease @telemetry
 include:openai @telemetry
 include:osu @telemetry
