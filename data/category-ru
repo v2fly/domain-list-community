@@ -137,8 +137,10 @@ vigo.tech          # Vigo, network and content delivery quality monitoring
 vimu.tv            # Vimu Media Player
 yourgood.app       # CRM for small business
 zapishu.me         # Online booking and CRM service for private specialists
-bonuscake.ru       # Russian promo code, discount, and loyalty rewards aggregator
-eventtrace.ru      # bonuscake.ru mirror
+
+# Bonus Cake (Russian loyalty rewards aggregator)
+bonuscake.ru
+eventtrace.ru      # mirror
 
 # edna (Russian CPaaS/messaging vendor)
 edna.id
