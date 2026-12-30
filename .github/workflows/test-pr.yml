@@ -63,7 +63,7 @@ jobs:
         run: |
           echo "Base: ${{ github.event.pull_request.base.sha }}"
           echo "Head: ${{ github.event.pull_request.head.sha }}"
-          diff -us BASE-${{ github.run_number }}-dlc.yml TEST-${{ github.run_number }}-dlc.yml | tee TEST-${{ github.run_number }}-dlc.diff
+          diff -us BASE-${{ github.run_number }}-dlc.yml TEST-${{ github.run_number }}-dlc.yml | tee TEST-${{ github.run_number }}-dlc.diff || [ "$?" -eq 1 ]
           rm -f BASE-${{ github.run_number }}-dlc.yml TEST-${{ github.run_number }}-dlc.yml
 
       - name: Upload TEST-${{ github.run_number }} files
