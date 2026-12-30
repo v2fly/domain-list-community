@@ -3,6 +3,15 @@ on:
   pull_request:
     branches:
       - master
+    paths-ignore:
+      - "**/*.md"
+
+defaults:
+  run:
+    shell: bash
+permissions:
+  contents: write
+
 jobs:
   build:
     name: Build
