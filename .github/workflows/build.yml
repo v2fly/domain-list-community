@@ -4,7 +4,13 @@ on:
     branches:
       - master
     paths-ignore:
-      - "**/README.md"
+      - "**/*.md"
+
+defaults:
+  run:
+    shell: bash
+permissions:
+  contents: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -32,7 +38,6 @@ jobs:
         run: |
           echo "RELEASE_NAME=$(date +%Y%m%d%H%M%S)" >> $GITHUB_ENV
           echo "TAG_NAME=$(date +%Y%m%d%H%M%S)" >> $GITHUB_ENV
-        shell: bash
 
       - name: Build dlc.dat and plain lists
         run: |
