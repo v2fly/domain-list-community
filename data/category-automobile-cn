@@ -1,3 +1,16 @@
+# 中国汽车工业协会
+autoreview.com.cn
+caam.org.cn
+# 中国汽车技术研究中心有限公司
+c-ncap.org.cn
+catarc.ac.cn
+# 中汽研科技有限公司
+catarc.tech
+# 全国汽车标准化技术委员会
+catarc.org.cn
+# 中国汽车工程学会
+sae-china.org
+
 # 汽车资讯
 ## 车质网
 12365auto.com
@@ -9,6 +22,9 @@ autoimg.cn
 autoimg.com.cn
 ## 易车‌
 include:bitauto
+## 第一电动网
+d1ev.com
+touchev.com
 ## 懂车帝
 include:dongchedi
 ## 武汉木仓科技（驾考宝典）
@@ -17,9 +33,15 @@ kakamobi.com
 maiche.com
 mc-cdn.cn
 mucang.cn
+## 卡车之家
+360che.com
+3imx.cn
+kcimg.cn
+## 爱卡汽车
+xcar.com.cn
+xcarimg.com
 
 # 汽车品牌
-byd.com # 比亚迪
 chery.cn # 奇瑞
 faw.cn # 一汽
 faw-vw.com # 一汽-大众
@@ -29,6 +51,15 @@ jac.com.cn # 江淮
 lixiang.com # 理想
 seres.cn # 赛力斯
 xiaopeng.com # 小鹏
+
+## 比亚迪
+byd.com
+bydauto.com.cn
+bydglobal.com
+bydoceanauto.com
+fangchengbao.com
+tengshiauto.com
+yangwangauto.com
 ## 领克
 lynkco-test.com
 lynkco.com

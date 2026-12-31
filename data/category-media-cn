@@ -4,11 +4,13 @@ include:chinanews
 include:ifanr
 include:jiemian
 include:landian
+include:nfnews
 include:phoenix
 include:ruanmei
 include:sohu
 include:tmtpost
 include:weiphone
+include:xinhua
 include:xueqiu
 include:ynet
 
@@ -58,13 +60,24 @@ bowangcaijing.cn
 btime.com
 # 财经网
 caijing.com.cn
+# 财闻
+caiwennews.com
 # 财新网
 caixin.com
 # 参考消息
 cankaoxiaoxi.com
 ckxx.net
+# 中国经营网/中国经营报
+cb.com.cn
+cbjai.com.cn
+cbnet.com.cn
 # 电脑商情在线
 cbinews.com
+# 上海广播电视台（SMG）/第一财经
+cbndata.com
+cbnweek.com
+dtcj.com
+yicai.com
 # 通信产业网
 ccidcom.com
 # 中国消费网
@@ -125,6 +138,12 @@ cnfood.cn
 # 荆楚网/湖北日报
 cnhubei.com
 hubeidaily.net
+# 中国工信新闻网
+cnii.com.cn
+# 集邦咨询
+cnledw.com
+dramx.com
+trendforce.cn
 # CNMO
 cnmo.com
 # 中国食品药品网/中国医药报
@@ -195,8 +214,16 @@ donews.com
 # 大众日报
 dzng.com
 dzwww.com
-# 东方网
+# 上海报业集团/上观新闻
 eastday.com
+jfdaily.com
+jfdaily.com.cn
+shobserver.cn
+shobserver.com
+sumg.com.cn
+whb.cn
+xinmin.cn
+xinminweekly.com.cn
 # 亿邦动力
 ebrun.com
 # 经济观察网
@@ -289,9 +316,6 @@ idcquan.com
 igao7.com
 # 砍柴网
 ikanchai.com
-# 南方周末
-infzm.com
-nfpeople.com
 # 齐鲁网
 iqilu.com
 # 艾瑞咨询
@@ -302,11 +326,9 @@ istv.cn
 it168.com
 # 正义网
 jcrb.com
-# 上观新闻/解放日报
-jfdaily.com
-jfdaily.com.cn
-shobserver.cn
-shobserver.com
+# 金华新闻网
+jhnews.com.cn
+jinhua.com.cn
 # 华尔街见闻
 jianyuweb.com
 wallstcn.com
@@ -358,15 +380,10 @@ leiphone.com
 # 三联生活周刊/三联书店
 lifeweek.com.cn
 sdxjpc.com
-# 新华社
-mcndata.cn
-news.cn
-newscdn.cn
-newsimg.cn
-shuwen.com
-xinhuanet.com
-xinhuaxmt.com
-xinhuazhiyun.com
+# 流媒体网
+lmtw.com
+# 萌芽杂志社
+mengya.com
 # 今日观察网
 miercn.com
 # 闽南网
@@ -381,8 +398,6 @@ nbd.com.cn
 neweekly.com.cn
 # 四川新闻网
 newssc.org
-# 奥一新闻
-oeeee.com
 # 维科网
 ofweek.com
 # 我苏网
@@ -402,6 +417,7 @@ pdnews.cn
 people.cn
 people.com.cn
 peopleapp.com
+rmlt.com.cn
 # 投资界
 pedaily.cn
 # 品玩
@@ -449,8 +465,6 @@ snxw.com
 solidot.org
 # 速途网
 sootoo.com
-# 南方新闻网
-southcn.com
 # 南方财富网
 southmoney.com
 # 少数派
@@ -488,6 +502,8 @@ upsort.com
 # 动脉网
 vbdata.cn
 vcbeat.top
+# 未央网
+weiyangx.com
 # 中工网/工人日报社
 workercn.cn
 # 人人都是产品经理
@@ -496,9 +512,6 @@ woshipm.com
 xhby.net
 # 西陆网
 xilu.com
-# 新民报
-xinmin.cn
-xinminweekly.com.cn
 # 新快报
 xkb.com.cn
 # 学习强国
@@ -508,8 +521,8 @@ yangtse.com
 yzwb.net
 # 金羊网/羊城晚报
 ycwb.com
-# 第一财经
-yicai.com
+# 野马财经
+yemacaijing.com
 # 中国青年网
 youth.cn
 # 云南网

@@ -75,6 +75,8 @@ chengquan.cn
 ## 汇付天下
 cloudpnr.com
 huifu.com
+## 中金支付
+cpcn.com.cn
 ## 国联安基金
 cpicfunds.com
 ## 易鑫金融
@@ -124,6 +126,8 @@ umfintech.com
 umpay.com
 ## 易宝支付
 yeepay.com
+## 云合慧通
+yohipay.com
 ## 银盛支付
 ysepay.com
 
@@ -251,6 +255,7 @@ vipstatic.com
 ## 爱赞助
 azz.net
 ## 首旅如家/和美酒店
+btg.com.cn
 btghotels.com
 bthhotels.com
 homeinns.com
@@ -326,6 +331,8 @@ lawtime.cn
 lawtimeimg.com
 ## 鲁班到家
 lbdj.com
+## 乐有家
+leyoujia.com
 ## 领星（跨境电商亚马逊ERP）
 lingxing.com
 ## 卢米埃影院
@@ -335,6 +342,9 @@ manmanbuy.com
 ## 美物清单
 maxonesoft.com
 meiwulist.com
+## 我爱我家
+5i5j.com
+meethome.com
 ## OZONBIGSELL分析产品系统
 ozonbigsell.com
 ## 朴朴
@@ -348,8 +358,14 @@ ruseer.com
 ## 搜了网
 51sole.com
 solepic.com
+## 深圳房地产信息网
+szhome.com
+szhomeimg.com
 ## 土巴兔
 to8to.com
+## 途家网
+tujia.com
+tujiacdn.com
 ## 途牛网
 tuniu.com
 tuniu.net
@@ -512,6 +528,8 @@ zhongliujie.com
 12377.cn
 gov.cn
 mil.cn
+## 国家卫生健康委人才交流服务中心
+21wecan.com
 ## 杭州市民卡
 96225.com
 ## 中华全国总工会
@@ -539,6 +557,8 @@ cqge.com.cn
 ## 重庆市道路运输事务中心
 cqsdlys.cn
 cqyyxc.com
+## 华润集团
+crc.com.cn
 ## 数字郑州科技有限公司
 digitalcnzz.com
 ## 国家林业和草原局自然保护区研究中心
@@ -550,6 +570,8 @@ m12333.cn
 si12333.cn
 ## 中央气象台
 nmc.cn
+## 网联清算有限公司
+nucc.com
 ## 中国人民银行征信中心
 pbccrc.org.cn
 ## 中国互联网联合辟谣平台
@@ -776,6 +798,7 @@ include:intsig
 include:jianshu
 include:jinshuju
 include:keep
+include:kingdee
 include:lagou
 include:liepin
 include:linakesi
@@ -829,6 +852,13 @@ asklib.com
 bambulab.cn
 makerworld.com.cn
 bblmw.com
+## 众言科技
+bestcem.cn
+bestcem.com
+idiaoyan.com
+spsspro.com
+wenjuan.com
+wenjuan.pub
 ## BOSS 直聘
 bosszhipin.com
 zhipin.com
@@ -843,6 +873,8 @@ choiceform.com
 ## 下厨房
 chuimg.com
 xiachufang.com
+## 出境易
+chujingapp.com
 ## 天润融通 AI外呼 客服
 clink.cn
 ## 当贝
@@ -861,10 +893,14 @@ digitaling.com
 ## 豆果美食
 douguo.com
 douguo.net
+## 卓易科技
+droi.com
+droitong.com
 ## 短书
 duanshu.com
 ## 兑吧
 dui88.com
+duiba.cn
 duiba.com.cn
 ## 易聊科技
 easyliao.com
@@ -883,6 +919,9 @@ flashduty.com
 foundertype.com
 ## 发现报告
 fxbaogao.com
+## 一点资讯
+go2yd.com
+yidianzixun.com
 ## 共享记账
 gongxiangjizhang.com
 ## 快应用
@@ -909,6 +948,8 @@ i8tq.com
 tq121.com.cn
 weather.com.cn
 weatherdt.com
+## 化工安全人
+ichemsafe.com
 ## 国聘
 iguopin.com
 ## 沉浸式翻译 (中国版)
@@ -925,6 +966,10 @@ isigning.com
 jianzhimao.com
 ## 职友集
 jobui.com
+## 沃丰科技
+kefutoutiao.com
+udesk.cn
+udeskcs.com
 ## 逸创云客服
 kf5.com
 ## 鹿用
@@ -944,6 +989,8 @@ moseeker.com
 ntalker.com
 ## 排队网
 paidui.com
+## 红动网
+redocn.com
 ## 深信服
 sangfor.com.cn
 ## 世强硬创平台
@@ -974,17 +1021,18 @@ weiling.cn
 ## 微盟
 weimob.com
 weimobdc.com
-## 问卷网
-wenjuan.com
 ## X 浏览器
 xbext.com
 ## 小鹅通
 xeknow.com
 xiaoe-tech.com
 xiaoeknow.com
+## 消费保
+xfb365.com
 ## 印象笔记
 yinxiang.com
 ## 用友网络科技
+yonsuite.com
 yonyou.com
 yonyoucloud.com
 yybip.com
@@ -1092,6 +1140,7 @@ ibaotu.com # 包图网
 insta360.com # 影石Insta360
 jamcz.com # 晨钟网络科技
 jmgo.com # 坚果投影
+lockin.com # Lockin鹿客
 mediastory.cc # 闪电分镜
 mercurycom.com.cn # 水星
 roborock.com # 石头科技
@@ -1101,7 +1150,7 @@ socpk.com # 极客湾移动芯片排行
 suzuki-china.com # 铃木中国官网
 tenda.com.cn # 腾达
 tp-link.com.cn # 普联
-udesk.cn # 沃丰科技
+yeelight.com # 易来
 ysjf.com # 影视飓风
 yunxi.tv # 云犀
 
@@ -1126,6 +1175,9 @@ cfp.cn
 ishijue.com
 vcg.com
 vcgapi.com
+## 四川长虹
+changhong.com
+meiling.com
 ## 视源/视臻/视睿
 cvte.com
 maxhub.com
@@ -1166,10 +1218,17 @@ xsbapp.cn
 ## 凯迪仕
 juziwulian.com
 kaadas.com
+## 康佳
+konka.com
+xinfei.com
 ## UGREEN绿联
 lulian.cn
 ugnas.cloud
 ugnas.com
+## 二六三通信
+263.net
+263xmail.com
+net263.com
 ## 九号公司
 ninebot.com
 segwayrobotics.com
@@ -1238,6 +1297,7 @@ ipshu.com # 鄂B2-20110095-1
 ipshudi.com # IP属地查询
 itdog.cn # itdog网站工具箱
 iwangding.com # 网丁网络测速
+mingluji.com # 名录集
 rdnsdb.com # 闽ICP备15009794号
 shipxy.com # 船讯网 京ICP备11024593号-2
 tol.vip # 沪ICP备2022013949号-3
@@ -1309,7 +1369,6 @@ ycrx360.com
 2288.org
 258.com
 25mao.com # 粤ICP备17115456号-2
-263.net
 289.com
 2cto.com
 2dfire.com
@@ -1517,7 +1576,6 @@ chouti.com
 chuangxin.com
 chuansong.me
 chuansongme.com
-chujingapp.com # 湘ICP备2022023629号-1
 chushi.cool # 黑ICP备2023007238号-2
 chushou.tv
 city8.com
@@ -1742,6 +1800,7 @@ hotjob.cn # 沪ICP备10000326号-6
 houdao.com
 houyuantuan.com
 hprtupgrade.com # 闽ICP备17017244号-4
+hrloo.com
 hteacher.net
 huashengdaili.com
 huize.com
@@ -1826,7 +1885,6 @@ kdgalaxy.com
 kejet.net
 keyoo.com # 粤ICP备11037858号-3
 kimiss.com
-kingdee.com
 kiwiot.com # 粤ICP备14028808号-1
 kiyuu.club # 沪ICP备2022004023号-1
 kkzj.com
@@ -2137,7 +2195,6 @@ tshell.online # 皖ICP备2024050803号-1
 ttshitu.com # 苏ICP备2024114441号-1
 tuicool.com
 tuiwen.net
-tujia.com
 tumukaoyan.com # 湘ICP备2022001596号-1
 tutuapp.com
 tuwan.com
@@ -2181,7 +2238,6 @@ webportal.top
 weicaifu.com
 weilaicaijing.com
 weixing.com
-weiyangx.com
 welltrend-edu.com
 whlovehome.com
 wicresoft.com
@@ -2251,6 +2307,7 @@ xsa239.com
 xuanchuanyi.com
 xue51.com
 xuekanba.com
+xueshu.com
 xuexicha.com
 xundupdf.com
 xxrsm.com # 粤ICP备19156321号-2
@@ -2301,7 +2358,6 @@ yunba.io
 yunkanpan.com # 京ICP备15036006号-3
 yunqishi.net
 yunshipei.com
-yunzhijia.com
 yupoo.com
 yuzua.com
 yxbao.com
