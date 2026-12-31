@@ -10,6 +10,7 @@ include:ruanmei
 include:sohu
 include:tmtpost
 include:weiphone
+include:xinhua
 include:xueqiu
 include:ynet
 
@@ -356,15 +357,6 @@ leiphone.com
 # 三联生活周刊/三联书店
 lifeweek.com.cn
 sdxjpc.com
-# 新华社
-mcndata.cn
-news.cn
-newscdn.cn
-newsimg.cn
-shuwen.com
-xinhuanet.com
-xinhuaxmt.com
-xinhuazhiyun.com
 # 今日观察网
 miercn.com
 # 闽南网
