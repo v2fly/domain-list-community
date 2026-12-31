@@ -4,6 +4,7 @@ include:chinanews
 include:ifanr
 include:jiemian
 include:landian
+include:nfnews
 include:phoenix
 include:ruanmei
 include:sohu
@@ -289,9 +290,6 @@ idcquan.com
 igao7.com
 # 砍柴网
 ikanchai.com
-# 南方周末
-infzm.com
-nfpeople.com
 # 齐鲁网
 iqilu.com
 # 艾瑞咨询
@@ -381,8 +379,6 @@ nbd.com.cn
 neweekly.com.cn
 # 四川新闻网
 newssc.org
-# 奥一新闻
-oeeee.com
 # 维科网
 ofweek.com
 # 我苏网
@@ -449,8 +445,6 @@ snxw.com
 solidot.org
 # 速途网
 sootoo.com
-# 南方新闻网
-southcn.com
 # 南方财富网
 southmoney.com
 # 少数派
