@@ -117,6 +117,7 @@ include:xtom
 include:yahoo
 include:yandex
 include:zscaler
+include:zuora
 
 # Remote Control
 include:category-remote-control
