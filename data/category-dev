@@ -48,6 +48,7 @@ include:qt
 include:readthedocs
 include:redhat
 include:redis
+include:revenuecat
 include:ruby
 include:rust
 include:scala
